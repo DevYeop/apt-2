@@ -1,0 +1,3765 @@
+<!DOCTYPE html
+	PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta name="viewport"
+		content="width=device-width, initial-scale=1.0, maximum-scale=4.0, minimum-scale=1.0, user-scalable=yes, target-densitydpi=medium-dpi" />
+
+	<script type="text/javascript" src="../../module/popupoverlay/jquery-2.1.4.js"></script>
+	<script language='javascript' src='../../module/js/common.js@v=1.2'></script>
+	<script language='javascript' src='../link.js@v=1'></script>
+	<link rel="stylesheet" type="text/css" href="../button.css">
+	<link type='text/css' rel='stylesheet' href='../../module/popupoverlay/popupoverlay.css'>
+
+
+	<link href="../smarteditor/css/font.css" rel="stylesheet" type="text/css">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<script language='javascript'>
+		function filedownload(r, s) {
+			location.href = 'http://i-web.kr/kimhae/upfile/' + r;
+		}
+
+		function callNumber(num) {
+			top.location.href = "tel:" + num;
+		}
+		function smsNumber(num) {
+			top.location.href = "sms:" + num;
+		}
+	</script>
+
+	<script language='javascript'>
+		function filedownloadTotal(r, s, u) {
+			form = document.frm_filedownTotal;
+			form.rfile.value = r;
+			form.sname.value = s;
+			if (form.userid.value != u) {
+				form.userid.value = u;
+			}
+			form.submit();
+		}
+	</script>
+
+
+
+	<form name='frm_filedownTotal' method='post' action='https://i-web.kr/skins/board/file_down.php'>
+		<input type='hidden' name='rfile' value=''>
+		<input type='hidden' name='sname' value=''>
+		<input type='hidden' name='userid' value='kimhae'>
+	</form>
+
+
+
+
+
+
+
+
+	<!-- Smartlog -->
+	<script type="text/javascript">
+		var hpt_info = { '_account': 'UHPT-19489', '_server': 'a23' };
+	</script>
+	<script language="javascript" src="http://cdn.smlog.co.kr/core/smart.js" charset="utf-8"></script>
+	<noscript><img src="http://a23.smlog.co.kr/smart_bda.php?_account=19489" style="display:none;width:0;height:0;"
+			border="0" /></noscript>
+	<!-- 회원탈퇴용-->
+
+	<iframe name='ifra_secede' src='about:blank' width='0' height='0' frameborder='0' scrolling='no'></iframe>
+
+	<form name='frm_secede' method='post' action='main.php@SITE_ID=kimhae.html'>
+		<input type='hidden' name='type' value=''>
+		<input type='hidden' name='site_id' value='kimhae'>
+		<input type='hidden' name='userid' value=''>
+	</form>
+
+	<!-- /회원탈퇴용-->
+
+	<style>
+		.h-call {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 42px;
+			height: 42px;
+			background: #666;
+			border-radius: 50%;
+		}
+
+		.h-call i {
+			color: #fff;
+			font-size: 20px;
+		}
+	</style>
+
+	<style>
+		:root {
+			--color-theme: ;
+		}
+	</style>
+	<SCRIPT language="JavaScript">
+		// 쿠키를 만듭니다. 아래 closeWin() 함수에서 호출됩니다
+
+		function setCookie(name, value, expiredays) {
+			var todayDate = new Date();
+			todayDate.setDate(todayDate.getDate() + expiredays);
+			document.cookie = name + "=" + escape(value) + "; path=/; expires=" + todayDate.toGMTString() + ";"
+		}
+
+		// 체크후 닫기버튼을 눌렀을때 쿠키를 만들고 창을 닫습니다
+
+		function closeWin(day, no, reg) {
+			form = document['pop' + no];
+
+			id = reg;
+
+			if (form.event1.checked) {
+				setCookie("Coo" + id, "done", day); // 오른쪽 숫자는 쿠키를 유지할 기간을 설정합니다		
+			}
+
+			var LayerClose = document.getElementById('divpop' + no);
+			LayerClose.style.visibility = "hidden";
+
+			$("body").css('margin-bottom', '0');
+			$('#divpop' + no).html('')
+		}
+
+		function getCookie(name) {
+			var nameOfCookie = name + "=";
+			var x = 0;
+			while (x <= document.cookie.length) {
+				var y = (x + nameOfCookie.length);
+				if (document.cookie.substring(x, y) == nameOfCookie) {
+					if ((endOfCookie = document.cookie.indexOf(";", y)) == -1)
+						endOfCookie = document.cookie.length;
+					return unescape(document.cookie.substring(y, endOfCookie));
+				}
+				x = document.cookie.indexOf(" ", x) + 1;
+				if (x == 0)
+					break;
+			}
+			return "";
+		}
+
+	</SCRIPT>
+
+
+	<script language='javascript'>
+		function Layer_Loading(layer) {
+			LayerNotice = document.getElementById(layer);
+			LayerNotice.style.visibility = "visible";
+		}
+
+		function Layer_Loading2(layer, mod) {
+
+			var LayerNotice = document.getElementById(layer);
+			if (mod == 'top') {
+				LayerNotice.style.top = '0';
+			} else {
+				LayerNotice.style.bottom = '0';
+			}
+
+
+			LayerNotice.style.visibility = "visible";
+
+
+		}
+	</script>
+
+
+
+	<style type='text/css'>
+		.popupContent {
+			width: 320px;
+			margin: 0 auto;
+			background: #fff;
+			min-height: 100px;
+		}
+
+		.popupContent img {
+			margin: 0 auto;
+			max-width: 320px !important;
+			display: block;
+		}
+
+		.mentBox img {}
+	</style>
+
+
+
+
+
+
+	<div id='divpop0' style="top:10px;width:100%;padding:0 auto;position:absolute; visibility:hidden; z-index:99999;">
+		<form name='pop0'>
+
+
+			<div class='popupContent'>
+				<a href="https://form.naver.com/response/08trmoj-3QaT12VgCNxV1Q" target="_blank">
+					<div style="text-align:center;">
+						<img src="https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/pop-banner.png"
+							style="max-width:100%; height:auto;" alt="배너">
+					</div>
+				</a>
+			</div>
+			<div>
+				<table cellpadding='0' cellspacing='0' border='0' width='320' bgcolor='#161817' height='30'
+					style='margin:0 auto;'>
+					<tr>
+						<td width='10'><input type='checkbox' name='event1' value=''
+								onclick="closeWin('1','0','175639320038170');" style='border:0px;'></td>
+						<td style='padding-top:1px;color:#FFFFFF;'>오늘 하루 열지않기</span></td>
+						<td align='right'><!-- 닫기 버튼 -->
+							<a href="#" onclick="return closeWin('', '0', '175639320038170')">[닫기]</a>
+
+						</td>
+						<script>
+							function closeWin(day, no, reg) {
+								var form = document['pop' + no];
+								var id = reg;
+
+								// '오늘 하루 보지 않기' 체크했으면 쿠키 저장
+								try {
+									if (form && form.event1 && form.event1.checked) {
+										setCookie("Coo" + id, "done", day);
+									}
+								} catch (e) { }
+
+								// 팝업 숨기기
+								var el = document.getElementById('divpop' + no);
+								if (el) {
+									el.style.display = 'none';  // visibility 대신 display:none
+								}
+
+								return false; // 링크 기본 동작 막기
+							}
+
+						</script>
+					</tr>
+				</table>
+			</div>
+		</form>
+	</div>
+
+
+	<script language='javascript'>
+		id = '175639320038170';
+		if (getCookie("Coo" + id) != "done") {
+			Layer_Loading('divpop0')
+		}
+	</script>
+
+
+
+
+
+
+	<script src="../../module/jquery.popupoverlay.js"></script>
+	<link type='text/css' rel='stylesheet' href='../../module/popupoverlay.css'>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" href="reset.css"> <!-- CSS reset -->
+	<link rel="stylesheet" href="style03.css"> <!-- Resource style -->
+	<link rel="stylesheet" href="http://m.xn----v85e33bb9ic34ao1a46sxorqmat0dmry3f.com/skins/blockContent/menu.css">
+	<link rel="stylesheet" href="css/shop_css.css" />
+	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css">
+	<script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+	<script language='javascript' src='../../module/js/common.js'></script>
+	<script language='javascript' src='../module/js/common.js'></script>
+	<script language='javascript' src='../link.js'></script>
+
+</head>
+<!--
+<body onload="setTimeout(function() { window.scrollTo(0, 1) }, 100);">
+-->
+<form name='mFromGlobal' method='post' action='main.php@SITE_ID=kimhae.html'>
+	<input type='hidden' name='SITE_ID' value='kimhae'>
+	<input type='hidden' name='mCade01' value=''>
+	<input type='hidden' name='mCade02' value=''>
+	<input type='hidden' name='table_id' value=''>
+	<input type='hidden' name='uid' value=''>
+	<input type='hidden' name='type' value=''>
+</form>
+<style>
+	.cd-nav-trigger {
+		padding-top: 0;
+	}
+</style>
+
+
+<table cellpadding='0' cellspacing='0' border='0' width='100%' bgcolor="">
+
+
+
+	<tr>
+		<td class="header" style="background:#ffffff; height: 80px;">
+			<div style='position:relative;'>
+				<div class="navi" style='position:relative;'>
+
+
+					<style>
+						.member_info a.login_btn {
+							padding: 8px 12px !important;
+							border-radius: 20px;
+						}
+
+						.has-children>a::after {
+							width: auto;
+							height: auto;
+							vertical-align: middle;
+						}
+
+						.langBtn {
+							display: inline-block !important;
+							padding: 10px 20px !important;
+							box-sizing: border-box;
+							border: 1px solid #e1e1e1;
+							border-radius: 20px;
+						}
+					</style>
+
+
+					<a href="javascript:;" onclick="sidebar_open('sidebar-menu');" class="m-top-menu"
+						style='position:absolute;font-size:24px;left:20px;top:17px;;'>
+						<i class="fa fa-bars" style=''></i>
+					</a>
+					<link rel="stylesheet" href="css/widget.css">
+					<script src="js/sidebar.js"></script>
+
+
+					<aside id="sidebar-box" class="ko">
+						<!-- <a href="javascript:;" onclick="sidebar_close('sidebar-menu');" class="sidebar-head-link3 sidebar-close en"> -->
+						<a href="javascript:;" class="sidebar-head-link3 sidebar-close en">
+							<img src="images/menu_close.png" alt="" width="25">
+						</a>
+						<!-- sidebar Content -->
+						<div id="sidebar-content" class="sidebar-content">
+							<!-- Menu -->
+							<div id="sidebar-menu" class="sidebar-item">
+								<!-- Common -->
+								<div class="sidebar-common">
+									<div class="member_info"
+										style='padding:15px 0;background:#fff;border-bottom:1px solid #e1e1e1;'>
+										<div style="">
+
+											<style type='text/css'>
+												.logoArea {
+													display: table;
+													font-family: 'NanumBarunGothic';
+													/*max-width:200px;*/
+													margin: 0 auto;
+													/*padding:0 5px;*/
+													box-sizing: border-box;
+													-webkit-box-sizing: border-box;
+													-moz-box-sizing: border-box;
+													transition: all 0.5s;
+													cursor: pointer;
+													line-height: 55px;
+												}
+
+
+
+												.logoAreaBox {
+													background-color: rgba(0, 0, 0, 0.5);
+												}
+
+												.logoAreaBox img {
+													opacity: 0.1;
+												}
+
+												.logoArea .logoBtnTxt {
+													display: none;
+													position: absolute;
+													font-family: 'NanumGothic';
+													text-align: center;
+													color: #fff;
+													font-weight: 800;
+													font-size: 16px;
+													text-shadow: -1.5px 0 #EBA62A, 0 1.5px #EBA62A, 1.5px 0 #EBA62A, 0 -1.5px #EBA62A;
+													transition: all 0.5s;
+												}
+
+												.logoArea .logoBtnTxt:hover {
+													transform: scale(1.3);
+												}
+											</style>
+
+
+											<div class="logoArea" onclick="javascript:GoHome();" data-type='file'>
+												<img src='https://i-web.kr/kimhae/upfile/L250805103254.png'
+													style='max-width:200px;max-height:55px;vertical-align:middle;'>&nbsp;
+											</div>
+
+
+										</div>
+									</div>
+									<div class="h15"></div>
+								</div>
+
+								<main class="cd-main-content" style='position:relative;'>
+
+									<nav class="cd-side-nav" style='visibility:visible;opacity:1;'>
+										<div style="text-align:center;"></div>
+										<ul>
+											<li><a href='javascript:GoSubMenu("사업개요","")'
+													style='cursor:pointer;'>사업개요</a></li>
+											<li><a href='javascript:GoSubMenu("입지환경","")'
+													style='cursor:pointer;'>입지환경</a></li>
+											<li><a href='javascript:GoSubMenu("특별함","")' style='cursor:pointer;'>특별함</a>
+											</li>
+											<li><a href='javascript:GoSubMenu("프리미엄","")'
+													style='cursor:pointer;'>프리미엄</a></li>
+											<li><a href='javascript:GoSubMenu("유닛안내","")'
+													style='cursor:pointer;'>유닛안내</a></li>
+											<li><a href='javascript:GoSubMenu("타입안내","")'
+													style='cursor:pointer;'>타입안내</a></li>
+											<li><a href='https://form.naver.com/response/08trmoj-3QaT12VgCNxV1Q'
+													target='_blank' style='cursor:pointer;'>빠른예약</a></li>
+											<li><a href='javascript:GoSubMenu("장기일반 민간임대","")'
+													style='cursor:pointer;'>장기일반 민간임대</a></li> <!--
+							<li class="" style="padding:20px 0 20px 12px;">
+								<a class="langBtn" href="http://eng.nextgroup.or.kr/" target="_blank">ENG</a>
+							</li>
+							 -->
+										</ul>
+									</nav>
+
+								</main> <!-- .cd-main-content -->
+
+							</div>
+						</div>
+				</div>
+
+				</aside>
+
+
+				<div id="sidebar-box-mask" class="sidebar-close"></div>
+
+				<script>
+					$('.sidebar-close').click(function () {
+						var div = $("#sidebar-box");
+						var side = is_sidebar();
+						ani_sidebar(div, side, sidebar_size);
+						sidebar_mask('hide');
+						return false;
+					});
+					function blockScrolling(t) {
+						if (t.includes('/')) {
+							const tt = t.split('/');
+							const h = tt[0].replace('blockOrder', '');
+
+							$("body,html").stop().animate({
+								//"scrollTop": $(document).height()
+								"scrollTop": $("#blockWrap>div:nth-child(" + h + ")").offset().top + parseInt(tt[1])
+							});
+
+							$('.sidebar-close').click();
+
+						} else {
+							const h = t.replace('blockOrder', '');
+							$("body,html").stop().animate({ "scrollTop": $("#blockWrap>div:nth-child(" + h + ")").offset().top });
+						}
+					}
+					//서브 일반페이지
+					function GoSubMenuBlockOrder(c1) {
+
+						if (c1.includes('blockOrder')) {
+							document.location.href = '/skins/blockContent/main.php?mCade01=&mCade02=&SITE_ID=kimhae&blockScrollingSub=' + c1;
+						}
+
+						form = document.mFromGlobal;
+						form.mCade01.value = c1;
+						form.mCade02.value = c2;
+						form.action = 'sub01.php';
+						form.submit();
+					}
+				</script>
+
+				<script src="js/jquery.menu-aim.js"></script>
+				<script src="js/main.js"></script> <!-- Resource jQuery -->
+
+			</div>
+			<div style="">
+
+				<style type='text/css'>
+					.logoArea {
+						display: table;
+						font-family: 'NanumBarunGothic';
+						/*max-width:200px;*/
+						margin: 0 auto;
+						/*padding:0 5px;*/
+						box-sizing: border-box;
+						-webkit-box-sizing: border-box;
+						-moz-box-sizing: border-box;
+						transition: all 0.5s;
+						cursor: pointer;
+						line-height: 55px;
+					}
+
+
+
+					.logoAreaBox {
+						background-color: rgba(0, 0, 0, 0.5);
+					}
+
+					.logoAreaBox img {
+						opacity: 0.1;
+					}
+
+					.logoArea .logoBtnTxt {
+						display: none;
+						position: absolute;
+						font-family: 'NanumGothic';
+						text-align: center;
+						color: #fff;
+						font-weight: 800;
+						font-size: 16px;
+						text-shadow: -1.5px 0 #EBA62A, 0 1.5px #EBA62A, 1.5px 0 #EBA62A, 0 -1.5px #EBA62A;
+						transition: all 0.5s;
+					}
+
+					.logoArea .logoBtnTxt:hover {
+						transform: scale(1.3);
+					}
+				</style>
+				<script>
+					function callNumber(num) {
+						window.location.href = "tel:" + num;
+					}
+				</script>
+
+
+				<div class="logoArea" onclick="javascript:GoHome();" data-type='file'>
+					<img src='https://i-web.kr/kimhae/upfile/L250805103254.png'
+						style='max-width:200px;max-height:55px;vertical-align:middle;'>&nbsp;
+				</div>
+
+
+			</div>
+
+			<div style='position:absolute;top:17px;right:15px;'>
+				<a href="tel:1555-5949" style="color:#000000 !important;">
+					<img class="imgfull" src="../007/img/call4.png" style="width:35px;margin:5px;">
+				</a>
+
+			</div>
+
+			</div>
+		</td>
+	</tr>
+
+	<tr>
+		<td align="center" bgcolor="d1d1d1" height="1"></td>
+	</tr>
+
+</table>
+
+<div class="m_visual">
+	<script type="text/javascript" src="../js/jquery.bxslider.min.js"></script>
+	<link rel="stylesheet" href="../js/jquery.bxslider.css" />
+
+	<style type='text/css'>
+		li {
+			list-style: none;
+			word-break: break-all;
+			padding: 0;
+			margin: 0;
+		}
+
+		ul {
+			list-style: none;
+			word-break: break-all;
+			padding: 0;
+			margin: 0;
+		}
+
+		.mainBx img {
+			width: 100%;
+		}
+	</style>
+
+
+
+
+
+	<ul class="slider mainBx" id='SlidebannerBox1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20' style='z-index:1;'>
+
+	</ul>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<style type='text/css'>
+	.clearfix {
+		*zoom: 1
+	}
+
+	.clearfix:after {
+		clear: both;
+		display: block;
+		content: '';
+	}
+
+	.limitTxt {
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+
+	.box_ {
+		overflow: hidden;
+		box-sizing: border-box;
+	}
+
+	.box_ li {
+		list-style: none;
+	}
+
+	.box_on {
+		border: 1px solid #ff0000;
+	}
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+<link type='text/css' rel='stylesheet' href='css/animate.css'>
+<link type='text/css' rel='stylesheet' href='css/effects.css'><!-- 배너효과 -->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css">
+<link type='text/css' rel='stylesheet' href='css/manager.css'>
+
+
+<style type='text/css'>
+	#blockWrap .addBtn01 {
+		position: absolute;
+		left: 10px;
+		top: 0;
+		margin-top: -15px;
+		z-index: 99;
+	}
+
+	#blockWrap .addBtn02 {
+		position: relative;
+		left: 0;
+		top: 0;
+		margin: -15px 0 0 10px;
+		z-index: 99;
+	}
+
+	#blockWrap .blockEditDiv {
+		display: none;
+	}
+</style>
+<link rel="stylesheet" type="text/css" href="http://i-web.kr/skins/board/slick/contentM.css">
+<!-- slick slide -->
+<script src="http://i-web.kr/skins/board/slick/slick.js"></script>
+<!-- Main UI Script -->
+<script src="http://i-web.kr/skins/board/slick/ui.js"></script>
+<div id='blockWrap' style='overflow:hidden;'>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_113944 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_113944 {
+				width: 100%;
+			}
+
+			#kimhae_113944 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_113944 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_113944 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_113944 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_113944 .bx-wrapper .bx-pager,
+			#kimhae_113944 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_113944' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class="bxSlide113944_1" style='z-index:1;'>
+					<div><img src='https://i-web.kr/kimhae/upfile/M250805103748.jpg' style='width:100%;'></div>
+					<div><img src='https://i-web.kr/kimhae/upfile/M250805103802.jpg' style='width:100%;'></div>
+				</div>
+
+
+
+
+				<script type="text/javascript">
+					$(document).ready(function () {
+
+						if ('horizontal' == 'fade') {
+							var bxSlide113944_1 = $(".bxSlide113944_1").bxSlider({
+								mode: 'fade',
+								touchEnabled: false,
+								speed: 600,
+								pause: 6000,
+								auto: true,
+								controls: false,
+								adaptiveHeight: false,
+								autoControls: false,
+								touchEnabled: (navigator.maxTouchPoints > 0),
+								pager: false
+							});
+
+
+						} else {
+							var bxSlide113944_1 = $(".bxSlide113944_1").bxSlider({
+								mode: 'horizontal',
+								touchEnabled: false,
+								speed: 600,
+								pause: 6000,
+								auto: true,
+								controls: false,
+								adaptiveHeight: false,
+								pager: false,
+								autoHover: false,
+								touchEnabled: (navigator.maxTouchPoints > 0),
+								onSlideAfter: function () {
+									bxSlide113944_1.stopAuto();
+									bxSlide113944_1.startAuto();
+								}
+							});
+						}
+
+						if ('' == 'on') {
+							$(".bxSlide113944_1").hover(
+								function () {
+									bxSlide113944_1.stopAuto();
+								},
+
+								function () {
+									bxSlide113944_1.startAuto();
+								}
+							);
+						}
+					});
+				</script>
+
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114070 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114070 {
+				width: 100%;
+			}
+
+			#kimhae_114070 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114070 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114070 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114070 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114070 .bx-wrapper .bx-pager,
+			#kimhae_114070 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114070' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805163118.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114030 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114030 {
+				width: 100%;
+			}
+
+			#kimhae_114030 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114030 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114030 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114030 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114030 .bx-wrapper .bx-pager,
+			#kimhae_114030 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114030' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805104008.jpg" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114034 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114034 {
+				width: 100%;
+			}
+
+			#kimhae_114034 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114034 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114034 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114034 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114034 .bx-wrapper .bx-pager,
+			#kimhae_114034 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114034' class='clearfix'>
+			<div class='box_ banArea'>
+				<!-- <div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805163519.png" width="100%"
+						height="">zz</div> -->
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114029 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114029 {
+				width: 100%;
+			}
+
+			#kimhae_114029 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114029 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114029 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114029 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114029 .bx-wrapper .bx-pager,
+			#kimhae_114029 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114029' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805103914.jpg" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114071 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114071 {
+				width: 100%;
+			}
+
+			#kimhae_114071 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114071 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114071 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114071 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114071 .bx-wrapper .bx-pager,
+			#kimhae_114071 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114071' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805164810.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114031 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114031 {
+				width: 100%;
+			}
+
+			#kimhae_114031 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114031 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114031 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114031 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114031 .bx-wrapper .bx-pager,
+			#kimhae_114031 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114031' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805104109.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114072 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114072 {
+				width: 100%;
+			}
+
+			#kimhae_114072 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114072 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114072 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114072 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114072 .bx-wrapper .bx-pager,
+			#kimhae_114072 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114072' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805163658.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114067 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114067 {
+				width: 100%;
+			}
+
+			#kimhae_114067 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114067 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114067 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114067 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114067 .bx-wrapper .bx-pager,
+			#kimhae_114067 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114067' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805155000.jpg" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114073 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114073 {
+				width: 100%;
+			}
+
+			#kimhae_114073 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114073 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114073 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114073 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114073 .bx-wrapper .bx-pager,
+			#kimhae_114073 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114073' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805163739.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114060 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114060 {
+				width: 100%;
+			}
+
+			#kimhae_114060 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114060 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114060 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114060 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114060 .bx-wrapper .bx-pager,
+			#kimhae_114060 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114060' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805154524.jpg" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114032 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114032 {
+				width: 100%;
+			}
+
+			#kimhae_114032 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114032 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114032 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114032 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114032 .bx-wrapper .bx-pager,
+			#kimhae_114032 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114032' class='clearfix'>
+			<div class='box_ banArea'>
+				<!-- <div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805104353.png" width="100%"
+						height=""></div> -->
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114033 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114033 {
+				width: 100%;
+			}
+
+			#kimhae_114033 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114033 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114033 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114033 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114033 .bx-wrapper .bx-pager,
+			#kimhae_114033 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114033' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805153249.jpg" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_115400 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_115400 {
+				width: 100%;
+			}
+
+			#kimhae_115400 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_115400 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_115400 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_115400 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_115400 .bx-wrapper .bx-pager,
+			#kimhae_115400 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_115400' class='clearfix'>
+			<div class='box_ banArea'>
+				<!-- <div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250827171854.png" width="100%"
+						height=""></div> -->
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_115399 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_115399 {
+				width: 100%;
+			}
+
+			#kimhae_115399 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_115399 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_115399 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_115399 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_115399 .bx-wrapper .bx-pager,
+			#kimhae_115399 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+		<!-- 이미지 캐로셀 -->
+		<div id='kimhae_115399' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class="bxSlide115399_1" style='z-index:1;'>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_134552.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_134602.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_134630.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_134638.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_134650.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_134719.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_134902.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_134908.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_134920.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_134953.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_135004.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_135013.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_135030.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_135103.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_135115.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_145331.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_145340.jpg'
+							style='width:100%;'></div>
+					<div><img
+							src='https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/20250814_145346.jpg'
+							style='width:100%;'></div>
+
+				</div>
+
+
+
+
+				<script type="text/javascript">
+					$(document).ready(function () {
+
+						if ('horizontal' == 'fade') {
+							var bxSlide115399_1 = $(".bxSlide115399_1").bxSlider({
+								mode: 'fade',
+								touchEnabled: false,
+								speed: 600,
+								pause: 6000,
+								auto: true,
+								controls: true,
+								adaptiveHeight: false,
+								autoControls: false,
+								touchEnabled: (navigator.maxTouchPoints > 0),
+								pager: true
+							});
+
+
+						} else {
+							var bxSlide115399_1 = $(".bxSlide115399_1").bxSlider({
+								mode: 'horizontal',
+								touchEnabled: false,
+								speed: 600,
+								pause: 6000,
+								auto: true,
+								controls: true,
+								adaptiveHeight: false,
+								pager: true,
+								autoHover: false,
+								touchEnabled: (navigator.maxTouchPoints > 0),
+								onSlideAfter: function () {
+									bxSlide115399_1.stopAuto();
+									bxSlide115399_1.startAuto();
+								}
+							});
+						}
+
+						if ('' == 'on') {
+							$(".bxSlide115399_1").hover(
+								function () {
+									bxSlide115399_1.stopAuto();
+								},
+
+								function () {
+									bxSlide115399_1.startAuto();
+								}
+							);
+						}
+					});
+				</script>
+
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114074 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114074 {
+				width: 100%;
+			}
+
+			#kimhae_114074 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114074 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114074 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114074 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114074 .bx-wrapper .bx-pager,
+			#kimhae_114074 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114074' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805163843.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114068 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114068 {
+				width: 100%;
+			}
+
+			#kimhae_114068 .banArea {
+				float: left;
+				width: 50%;
+			}
+		</style>
+		<!-- 중앙상단 2개버튼 -->
+		<div class='hover-effects06'><img
+				src="https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/img-cut-1.png" width="100%"
+				height=""></div>
+
+		<div class='hover-effects06'><img
+				src="https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/img-cut-2.JPG" width="100%"
+				height=""></div>
+
+
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114069 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114069 {
+				width: 100%;
+			}
+
+			#kimhae_114069 .banArea {
+				float: left;
+				width: 50%;
+			}
+		</style>
+
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_115398 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_115398 {
+				width: 100%;
+			}
+
+			#kimhae_115398 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_115398 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_115398 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_115398 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_115398 .bx-wrapper .bx-pager,
+			#kimhae_115398 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_115398' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250827170533.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_115397 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_115397 {
+				width: 100%;
+			}
+
+			#kimhae_115397 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_115397 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_115397 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_115397 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_115397 .bx-wrapper .bx-pager,
+			#kimhae_115397 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_115397' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250827165746.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114075 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114075 {
+				width: 100%;
+			}
+
+			#kimhae_114075 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114075 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114075 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114075 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114075 .bx-wrapper .bx-pager,
+			#kimhae_114075 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114075' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805163913.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114061 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114061 {
+				width: 100%;
+			}
+
+			#kimhae_114061 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114061 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114061 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114061 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114061 .bx-wrapper .bx-pager,
+			#kimhae_114061 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114061' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805153945.jpg" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114076 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114076 {
+				width: 100%;
+			}
+
+			#kimhae_114076 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114076 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114076 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114076 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114076 .bx-wrapper .bx-pager,
+			#kimhae_114076 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114076' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805164742.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114062 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114062 {
+				width: 100%;
+			}
+
+			#kimhae_114062 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114062 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114062 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114062 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114062 .bx-wrapper .bx-pager,
+			#kimhae_114062 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114062' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805154034.jpg" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114077 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114077 {
+				width: 100%;
+			}
+
+			#kimhae_114077 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114077 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114077 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114077 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114077 .bx-wrapper .bx-pager,
+			#kimhae_114077 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114077' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805164049.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114063 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114063 {
+				width: 100%;
+			}
+
+			#kimhae_114063 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114063 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114063 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114063 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114063 .bx-wrapper .bx-pager,
+			#kimhae_114063 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114063' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805154138.jpg" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114078 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114078 {
+				width: 100%;
+			}
+
+			#kimhae_114078 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114078 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114078 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114078 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114078 .bx-wrapper .bx-pager,
+			#kimhae_114078 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114078' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805164112.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114064 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114064 {
+				width: 100%;
+			}
+
+			#kimhae_114064 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114064 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114064 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114064 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114064 .bx-wrapper .bx-pager,
+			#kimhae_114064 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114064' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805154235.jpg" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114079 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114079 {
+				width: 100%;
+			}
+
+			#kimhae_114079 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114079 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114079 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114079 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114079 .bx-wrapper .bx-pager,
+			#kimhae_114079 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114079' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805164211.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114065 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114065 {
+				width: 100%;
+			}
+
+			#kimhae_114065 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114065 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114065 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114065 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114065 .bx-wrapper .bx-pager,
+			#kimhae_114065 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114065' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805154610.jpg" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114080 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114080 {
+				width: 100%;
+			}
+
+			#kimhae_114080 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114080 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114080 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114080 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114080 .bx-wrapper .bx-pager,
+			#kimhae_114080 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114080' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805164949.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114066 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114066 {
+				width: 100%;
+			}
+
+			#kimhae_114066 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114066 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114066 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114066 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114066 .bx-wrapper .bx-pager,
+			#kimhae_114066 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<!-- <div id='kimhae_114066' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img src="https://i-web.kr/kimhae/upfile/M250805154643.jpg" width="100%"
+						height=""></div>
+			</div>
+		</div> -->
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_113942 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_113942 {
+				width: 100%;
+			}
+
+			#kimhae_113942 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_113942 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_113942 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_113942 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_113942 .bx-wrapper .bx-pager,
+			#kimhae_113942 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_113942' class='clearfix'>
+			<div class='box_ banArea'><a href="tel:1555-5949" target='_top' onfocus='this.blur();'>
+					<div class='hover-effects06'><img
+							src="https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/tell.png"
+							width="100%" height=""></div>
+				</a></div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114081 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114081 {
+				width: 100%;
+			}
+
+			#kimhae_114081 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114081 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114081 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114081 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114081 .bx-wrapper .bx-pager,
+			#kimhae_114081 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114081' class='clearfix'>
+			<div class='box_ banArea'>
+				<div class='hover-effects06'><img
+						src="https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/reward.png" width="100%"
+						height=""></div>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 20px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_113943 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<link rel="stylesheet" type="text/css"
+			href="http://m.xn----v85e33bb9ic34ao1a46sxorqmat0dmry3f.com/skins/blockContent/css/font.css">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+
+		<style type='text/css'>
+			#kimhae_113943 {
+				/* width:1200px; */
+				/* margin:20px auto; */
+			}
+
+			#kimhae_113943 .btn2 {
+				border: 1px solid #333;
+				padding: 10px 20px;
+				box-sizing: border-box;
+				margin: 0 auto;
+				font-family: 'Noto Sans', 'Noto Sans KR', '본고딕', NotoSans !important;
+			}
+
+			#kimhae_113943 .btn2:hover {
+				/*font-family:"pretendard Variable", pretendard, sans-serif !important;*/
+				font-family: 'Noto Sans', 'Noto Sans KR', '본고딕', NotoSans !important;
+				cursor: pointer;
+			}
+		</style>
+
+
+
+
+		<div id='kimhae_113943' class='clearfix'>
+			<div class='box_ banArea'>
+				<link rel="stylesheet" as="style" crossorigin
+					href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.6/dist/web/variable/pretendardvariable.css" />
+
+				<link rel="stylesheet" type="text/css"
+					href="http://m.xn----v85e33bb9ic34ao1a46sxorqmat0dmry3f.com/skins/blockContent/css/font.css">
+				<link rel="preconnect" href="https://fonts.googleapis.com">
+				<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+				<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap"
+					rel="stylesheet">
+
+
+
+				<style type="text/css">
+					#kimhae_113943 .mainContact * {
+						/*font-family: "Pretendard Variable", Pretendard, sans-serif;*/
+						font-family: 'Noto Sans', 'Noto Sans KR', '본고딕', NotoSans !important;
+					}
+
+					#kimhae_113943 .mainContact {
+						display: flex;
+						flex-wrap: wrap
+					}
+
+					#kimhae_113943 .mainContact .box {
+						width: 100%;
+						padding: 0 5px;
+						box-sizing: border-box;
+					}
+
+					#kimhae_113943 .mainContact .box.full {
+						width: 100%;
+					}
+
+					#kimhae_113943 .mainContact .box .inputw {
+						display: flex;
+						width: 100%;
+					}
+
+					#kimhae_113943 .mainContact .box strong {
+						width: 80px;
+						text-align: center;
+						color: #333;
+						line-height: 40px;
+						margin-left: 40px;
+					}
+
+					#kimhae_113943 .mainContact .box strong:first-child {
+						margin-left: 0px;
+					}
+
+					#kimhae_113943 .mainContact .box .typeText {
+						width: 200px;
+						margin: 0px;
+						height: 40px;
+						border: 0;
+						background: #fff;
+						font-size: 15px;
+						color: #999;
+						border: 1px solid #ddd;
+						box-sizing: border-box;
+						padding: 0 10px;
+						outline: none;
+						border-radius: 4px;
+					}
+
+					#kimhae_113943 .mainContact .btm {
+						margin-top: 10px;
+						padding: 0 5px;
+						overflow: hidden;
+						width: 100%;
+					}
+
+					#kimhae_113943 .mainContact .btm a {
+						display: inline-block;
+						height: 25px;
+						line-height: 25px;
+						border-bottom: 1px solid #aaa;
+						padding: 0 0px;
+						margin-left: 15px;
+						color: #333;
+						font-size: 14px;
+						cursor: pointer;
+					}
+
+					#kimhae_113943 .mainContact .btm label {
+						float: left;
+						font-size: 16px;
+						color: #333;
+					}
+
+					#kimhae_113943 .mainContact .btm .btnSubmit {
+						float: right;
+						width: 300px;
+						height: 55px;
+						background: #333;
+						color: #fff;
+						text-align: center;
+						line-height: 55px;
+						font-weight: 500;
+						border: 0;
+						font-size: 20px;
+						box-sizing: border-box;
+						border-radius: 4px;
+						#kimhae_113943
+						/*font-family: "Pretendard Variable", Pretendard, sans-serif;*/
+						font-family: 'Noto Sans', 'Noto Sans KR', '본고딕', NotoSans !important;
+					}
+
+					#kimhae_113943 .mainContact .typeArea {
+						width: 100%;
+						height: 200px;
+						font-size: 15px;
+						padding: 15px 20px;
+						width: 100%;
+						box-sizing: border-box;
+						margin-top: 5px;
+						height: 200px;
+						border: 1px solid #ddd;
+						border-radius: 4px;
+						outline: none;
+					}
+
+					#kimhae_113943 .form-all-box input[type='radio'] {
+						vertical-align: 0px;
+					}
+
+					#kimhae_113943 .form-all-box label {
+						line-height: 39px;
+						margin: 0 14px 0 0;
+					}
+
+					#kimhae_113943 .type-wrapbox {
+						display: flex;
+						flex-wrap: wrap;
+						align-items: center;
+						justify-content: end;
+					}
+
+					#kimhae_113943 .type-wrapbox label {
+						width: 23%;
+					}
+
+					/* #kimhae_113943 .type-wrapbox label{} */
+
+					.mainContact .btm :hover {
+						/*font-family: "Pretendard Variable", Pretendard, sans-serif;*/
+						font-family: 'Noto Sans', 'Noto Sans KR', '본고딕', NotoSans !important;
+					}
+
+					#Formkimhae_113943 .btn2 {
+						margin: 25px auto 0;
+						display: block;
+						width: 200px;
+						height: 50px;
+						background: #333333;
+						cursor: pointer;
+						color: #ffffff;
+						text-align: center;
+					}
+
+					@media screen and (max-width: 1024px) {
+						#kimhae_113943 .mainContact .box {
+							display: flex;
+							flex-wrap: wrap;
+							align-center: center;
+						}
+
+						#kimhae_113943 .mainContact .box strong {
+							margin-left: 0px;
+							width: 20%;
+							display: inline-block;
+						}
+
+						#kimhae_113943 .mainContact .box .typeText {
+							width: 80%;
+							height: 30px;
+							margin-bottom: 0px;
+						}
+
+						#kimhae_113943 .form-all-box .form-div {
+							width: 100%;
+							display: flex;
+							align-items: center;
+						}
+
+						#kimhae_113943 .form-all-box input[type='radio'] {
+							height: auto;
+						}
+
+						#kimhae_113943 .mainContact .typeArea {
+							height: 120px;
+						}
+
+						#kimhae_113943 .mainContact .btm {
+							display: flex;
+							flex-wrap: wrap;
+							margin-top: 0px;
+						}
+
+						#kimhae_113943 .mainContact .btm label {
+							width: 100%;
+						}
+
+						#kimhae_113943 .mainContact .btm .btnSubmit {
+							float: none;
+							margin: 20px 0 0 0;
+							height: 40px;
+							line-height: 40px;
+						}
+					}
+
+					@media screen and (max-width: 420px) {
+						#kimhae_113943 .mainContact .box strong {
+							width: 23%;
+						}
+
+						#kimhae_113943 .type-wrapbox label {
+							width: 21%;
+						}
+
+						#kimhae_113943.text360 {
+							font-size: 14px !important;
+						}
+					}
+
+					@media screen and (max-width: 360px) {
+						#kimhae_113943 .type-wrapbox {
+							justify-content: end;
+						}
+
+						#kimhae_113943 .type-wrapbox label {
+							width: 19%;
+						}
+
+						#kimhae_113943 .mainContact .box strong {
+							width: 24%;
+						}
+					}
+
+
+					/* @media  (max-width:768px){
+	#kimhae_113943 .mainContact .box{display:flex; flex-wrap:wrap;}
+	#kimhae_113943 .mainContact .box strong{margin-left:0px;}
+	#kimhae_113943 .mainContact .box .typeText{height:30px; margin-bottom:16px;}
+	#kimhae_113943 .form-all-box input[type='radio']{height:auto;}
+	#kimhae_113943 .mainContact .typeArea{height:120px;}
+	#kimhae_113943 .mainContact .btm{margin-top:0px;}
+	#kimhae_113943 .mainContact .btm .btnSubmit{float:none; margin:20px 0 0 0; height:40px; line-height:40px;}
+}  */
+				</style>
+
+				<script language='javascript'>
+					function kimhae_113943Chk() {
+						form = document.kimhae_113943;
+						if (isFrmEmpty(form.name, "성함을 입력해 주십시오")) return;
+						if (isFrmEmpty(form.mobile, "연락처를 입력해 주십시오")) return;
+
+						if (form.ok.checked == false) {
+							alert('약관에 동의해 주십시오');
+							return;
+						}
+
+						form.type.value = 'write';
+						form.target = 'ifra_gbl';
+						//form.action = '/skins/program_gbl/form03/proc02.php';
+						// form.action = '/skins/program_gbl/form03/proc_wa1106_m01.php';
+						// form.submit();
+
+						document.getElementById("Formkimhae_113943").reset();
+					}
+					function kimhae_113943Pop() {
+						document.getElementById("multi_ttl").innerHTML = '온라인문의';
+						document.getElementById("multiFrame").innerHTML = "<iframe name='ifra_online' src='../program_gbl/form03/up_index01.php@SITE_ID=kimhae&amp;GBL_USERID=.html' width='100%' height='500px' frameborder='0' style=''>";
+						$(".multiBox_open").click();
+					}
+
+				</script>
+
+				<form name='kimhae_113943' id='reserveForm'>
+					<input type='hidden' name='type' value=''>
+					<input type='hidden' name='skin_num' value=''>
+					<input type='hidden' name='SITE_ID' value='kimhae'>
+					<input type='hidden' name='GBL_USERID' value=''>
+					<input type='hidden' name='iw_name' value="(주)세현디엠씨">
+					<input type='hidden' name='iw_email' value='jslimmmm@naver.com'>
+
+					<div style='position:relative; min-height:460px;' class='clearfix mainContact'>
+						<div class="box form-all-box">
+							<div class="form-div">
+								<strong>성함</strong>
+								<input type="text" name="name" class="typeText" placeholder="성함을 입력해주세요."
+									autocomplete="off">
+							</div>
+
+							<div class="form-div">
+								<strong>연락처</strong>
+								<input type="text" name="mobile" class="typeText" placeholder="연락처를 입력해주세요."
+									autocomplete="off">
+							</div>
+
+							<div class="form-div">
+								<strong>방문일</strong>
+								<input type="date" name="date07" id="dateStart" class="typeText" value="2025-08-29"
+									autocomplete="off">
+							</div>
+
+							<div class="form-div">
+								<strong>방문시간</strong>
+								<select class="typeText typeText02" name="r_Time">
+									<option value="10:00 ~ 11:00">10:00 ~ 11:00</option>
+									<option value="11:00 ~ 12:00">11:00 ~ 12:00</option>
+									<option value="12:00 ~ 13:00">12:00 ~ 13:00</option>
+									<option value="13:00 ~ 14:00">13:00 ~ 14:00</option>
+									<option value="14:00 ~ 15:00">14:00 ~ 15:00</option>
+									<option value="15:00 ~ 16:00">15:00 ~ 16:00</option>
+									<option value="16:00 ~ 17:00">16:00 ~ 17:00</option>
+									<option value="17:00 ~ 18:00">17:00 ~ 18:00</option>
+								</select>
+							</div>
+
+							<script>
+								window.addEventListener("DOMContentLoaded", () => {
+									const dateInput = document.getElementById("dateStart");
+									const timeSelect = document.querySelector("select[name='r_Time']");
+
+									// 오늘 날짜를 yyyy-mm-dd 형식으로 세팅
+									const today = new Date();
+									const year = today.getFullYear();
+									const month = String(today.getMonth() + 1).padStart(2, "0");
+									const day = String(today.getDate()).padStart(2, "0");
+									dateInput.value = `${year}-${month}-${day}`;
+
+									// 현재 시각에 맞는 시간대 option 선택
+									const currentHour = today.getHours();
+
+									// 10시~18시 사이만 매칭
+									for (let option of timeSelect.options) {
+										const hourRange = option.value.split("~")[0].trim(); // "10:00" 같은 시작시간
+										const optionHour = parseInt(hourRange.split(":")[0], 10);
+
+										// 현재 시간이 범위 시작~끝 안에 포함되면 선택
+										if (currentHour >= optionHour && currentHour < optionHour + 1) {
+											option.selected = true;
+											break;
+										}
+									}
+								});
+							</script>
+
+
+
+						</div>
+
+						<div class="box full">
+							<textarea name="ment" class="typeArea" id="" placeholder="문의내용을 입력해 주세요."></textarea>
+						</div>
+						<div class="btm">
+							<label><input type="checkbox" name="ok" id="ok" value="Y" checked> 개인정보처리방침에 동의합니다. <a
+									onmouseover="javascript:document.getElementById('ch_txtbox_kimhae_113943').style.display='block';"
+									onmouseout="javascript:document.getElementById('ch_txtbox_kimhae_113943').style.display='none';"
+									class="more__">내용보기</a></label>
+
+							<div style="width:100%; text-align:center;">
+								<button type="button" class="btnSubmit" id="submitBtn">신청하기</button>
+							</div>
+						</div>
+						<!-- <div id="ch_txtbox_kimhae_113943" style="display:none; background:#ffffff; position:absolute; top:248px; left:314px; z-index:99; padding:10px; border:1px solid #ddd; border-radius:4px; box-sizing:border-box;"> -->
+						<div id="ch_txtbox_kimhae_113943"
+							style="display:none; background:#ffffff; position:absolute; bottom:80px; left:10px; z-index:99; font-size:12px; text-align:left; padding:8px; border:1px solid #ddd; border-radius:4px; box-sizing:border-box;">
+							<div style="color:#000000;">[ 개인정보수집 및 사용 ]</div><br>
+							<ul style="font-size:12px;">
+								<li>- 목적 : 상담 및 홍보광고</li>
+								<li>- 수집 : 이름, 전화번호</li>
+								<li>- 보유기간 : 목적 달성 시 지체없이 폐기</li>
+							</ul>
+						</div>
+
+
+
+					</div>
+
+
+				</form>
+
+				<script>
+					var today = new Date();
+					document.getElementById("dateStart").min = today.toISOString().split('T')[0];
+				</script>
+
+				<!-- 신청하기 버튼 클릭시 -->
+				<script>
+					const btn = document.getElementById("submitBtn");
+					const form = document.getElementById("reserveForm");
+
+					btn.addEventListener("click", async () => {
+						console.log("버튼 눌림 ✅");
+
+						const name = form.querySelector("input[name='name']").value.trim();
+						const mobile = form.querySelector("input[name='mobile']").value.trim();
+
+						if (!name) {
+							alert("성함을 입력해주세요.");
+							return;
+						}
+						if (!mobile) {
+							alert("연락처를 입력해주세요.");
+							return;
+						}
+
+						// 연락처 형식 검사 (01012345678 또는 010-1234-5678)
+						const phoneRegex = /^(01[016789])[-]?\d{3,4}[-]?\d{4}$/;
+						if (!phoneRegex.test(mobile)) {
+							alert("연락처 형식이 올바르지 않습니다.\n예: 010-1234-5678 또는 01012345678 ");
+							return;
+						}
+
+						// 진행중 표시
+						btn.disabled = true;
+						btn.style.backgroundColor = "#999"; // 색상 변경
+						btn.innerHTML = "진행중<span class='dots'></span>"; // 애니메이션 dots 삽입
+
+						try {
+							const res = await fetch("/api/sheet", {
+								method: "POST",
+								body: new FormData(form)
+							});
+
+							if (res.status === 200) {
+								alert("방문예약 신청이 완료되었습니다 🙂");
+								form.reset();
+							} else {
+								alert("제출 중 오류 발생");
+							}
+						} catch (err) {
+							alert("제출 중 오류 발생");
+						} finally {
+							// 원래 상태로 복귀
+							btn.disabled = false;
+							btn.style.backgroundColor = "";
+							btn.innerHTML = "신청하기";
+						}
+					});
+				</script>
+
+				<style>
+					/* 버튼 기본 스타일 (예시) */
+					.btnSubmit {
+						background-color: #007bff;
+						color: white;
+						padding: 0px 20px;
+						border: none;
+						border-radius: 6px;
+						font-size: 16px;
+						cursor: pointer;
+					}
+
+					.btnSubmit:disabled {
+						cursor: not-allowed;
+						opacity: 0.8;
+					}
+
+					/* 진행중 점 애니메이션 */
+					.dots::after {
+						content: '...';
+						animation: dots 1s steps(3, end) infinite;
+					}
+
+					@keyframes dots {
+						0% {
+							content: '';
+						}
+
+						33% {
+							content: '.';
+						}
+
+						66% {
+							content: '..';
+						}
+
+						100% {
+							content: '...';
+						}
+					}
+				</style>
+			</div>
+		</div>
+	</div>
+	<div style="padding:10px 0 10px 0 !important;position:relative;">
+		<style type='text/css'>
+			#kimhae_114088 {
+				margin: 0 auto 0 auto !important;
+			}
+		</style>
+		<style type='text/css'>
+			#kimhae_114088 {
+				width: 100%;
+			}
+
+			#kimhae_114088 .banArea {
+				float: left;
+				width: 100%;
+				;
+			}
+
+			#kimhae_114088 .bx-wrapper .bx-prev {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__left.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114088 .bx-wrapper .bx-next {
+				width: 40px;
+				height: 40px;
+				border-radius: 50%;
+				background: url("http://i-web.kr/skins/blockContent/images/arrow__right.png")no-repeat center center rgba(0, 0, 0, 0.13);
+				background-size: 20%;
+			}
+
+			#kimhae_114088 .bx-wrapper .bx-controls-direction a {
+				transform: translateY(-50%);
+				z-index: 10;
+			}
+
+			#kimhae_114088 .bx-wrapper .bx-pager,
+			#kimhae_114088 .bx-wrapper .bx-controls-auto {
+				bottom: 10px;
+			}
+		</style>
+
+		<div id='kimhae_114088' class='clearfix'>
+			<div class='box_ banArea'><iframe name='ifraBanner'
+					src='inc/iframeContent.php@SITE_ID=kimhae&amp;M_Num=1&amp;blockID=114088.html' width='100%'
+					height='300' scrolling='no' frameborder='0' allowtransparency='true'></iframe></div>
+		</div>
+	</div>
+
+
+</div>
+
+<script language='javascript'>
+	$(document).ready(function () {
+		$('#kimhae_113942').waypoint(function () {
+			$('#kimhae_113942').addClass('animated bounceInRight');
+		}, { offset: '100%' });
+		$('#kimhae_113943').waypoint(function () {
+			$('#kimhae_113943').addClass('animated bounceInRight');
+		}, { offset: '100%' });
+	});
+</script>
+
+<style>
+	.bannerGuide {
+		min-height: 175px;
+	}
+
+	.backgroundGuide {
+		min-height: 175px;
+	}
+
+	.mapGuide {
+		min-height: 175px;
+	}
+
+	.boardGalleryGuide {
+		min-height: 175px;
+	}
+
+	.boardListGuide {
+		min-height: 175px;
+	}
+
+	.shopGuide {
+		min-height: 175px;
+	}
+</style>
+
+
+
+<script>
+	heightH_Main = 1;
+	$('.gal_img').each(function () {
+		$(this).height($(this).width() * heightH_Main);
+	})
+	$(function () {
+		$('.gal_img').each(function () {
+
+			$(this).height($(this).width() * heightH_Main);
+		})
+
+		$(window).resize(function () {
+
+			$('.gal_img').each(function () {
+				$(this).height($(this).width() * heightH_Main);
+			})
+		})
+
+
+
+	})
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<div class="footer fixed_footer" style="width:100%;">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+
+	<style>
+		.copyTbl td p,
+		.copyTbl td span {
+			font-family: 'Noto Sans', 'Noto Sans KR', '본고딕', NotoSans !important;
+		}
+	</style>
+
+
+
+
+
+
+	<div style=''>
+
+		<table cellpadding='0' cellspacing='0' border='0' width='100%' bgcolor='f2f4f7'
+			style='border-top:1px solid #e1e1e1;border-bottom:1px solid #e1e1e1'>
+			<tr height='30'>
+				<td style='text-align:center;line-height:25px;'>
+					<b><a href="javascript:GoMenu('policy02');" class="footer_01">개인정보처리방침</a></b>
+					<span class='footer_01'>|</span>
+					<a href="javascript:GoMenu('policy01');" class="footer_01">이용약관</a>
+					<span class='footer_01'>|</span>
+
+
+					<a href="javascript:GoMenu('login');" onFocus='this.blur()' class='footer_01'>로그인</a>
+					<span class='footer_01'>|</span>
+					<a href="javascript:GoMenu('join');" onFocus='this.blur()' class='footer_01'>회원가입</a>
+				</td>
+			</tr>
+		</table>
+
+
+
+
+
+
+
+		<table cellpadding='0' cellspacing='0' border='0' width='100%' bgcolor='' style='border-radius:0 0 30px 30px;'>
+
+			<tr>
+				<td align='' style=''>
+					<table cellpadding='0' cellspacing='0' border='0' style=' width:100%;' class='copyTbl'>
+						<tr>
+							<td style='font-size:12px; line-height:1.5;'>
+								<div align="center" style="font-family: " noto="" sans="" kr";="" font-size:=""
+									medium;="" text-align:="" center;"=""><span
+										style="color: rgb(51, 51, 51); font-size: 8pt;">김해테크노밸리 제일풍경채
+										|&nbsp;</span><span style="color: rgb(85, 85, 85); font-size: 8pt;">시공 :
+										제일건설(주)</span><span
+										style="color: rgb(51, 51, 51); font-size: 8pt;">&nbsp;</span><span
+										style="color: rgb(51, 51, 51); font-size: 8pt;">|&nbsp;</span><span
+										style="color: rgb(85, 85, 85); font-size: 8pt;">&nbsp;시행 : (주)창암종합건설</span><span
+										style="color: rgb(85, 85, 85); font-size: 8pt;">&nbsp;</span><span
+										style="color: rgb(51, 51, 51); font-size: 8pt;">&nbsp;</span></div>
+								<div align="center" style="font-family: " noto="" sans="" kr";="" font-size:=""
+									medium;="" text-align:="" center;"=""><span
+										style="color: rgb(51, 51, 51); font-size: 8pt;">&nbsp;</span><span
+										style="color: rgb(51, 51, 51); font-size: 7pt;">마케팅: 대표 이상엽｜</span><span
+										style="color: rgb(85, 85, 85); font-size: 7pt;">대표전화:1555-5949</span><span
+										style="color: rgb(51, 51, 51); font-size: 7pt;">&nbsp;</span><span
+										style="color: rgb(51, 51, 51); font-size: 8pt;"><span
+											style="font-size: 7pt;">|</span>&nbsp;</span><span
+										style="color: rgb(51, 51, 51); font-size: 7pt;">김해 진례면 시례리214
+										시례지구B-3블럭</span><span
+										style="color: rgb(51, 51, 51); font-size: 7pt;">&nbsp;</span></div>
+								<div align="center" style="text-align: center;">
+									<font color="333333"><span style="font-size: 8pt;">&nbsp;Copyright (c) Lee.code Co.
+											All Rights Reserved.</span></font><span style="font-size: 11pt;"><span
+											style="font-size: 8pt;">&nbsp; </span>&nbsp;</span>
+								</div>
+								<p style="text-align: center;" align="center">
+									<font color="333333" style="font-family: " noto="" sans="" kr";="" font-size:=""
+										medium;="" text-align:="" start;"=""></font>
+								</p>
+								<div align="center" style="text-align: center;"><span style="font-size: 7pt;">※ 홈페이지에
+										시용된 내용 및 이미지등은 참고용으로 사실과 다를수 있습니다.</span></div>
+								<div align="center" style="text-align: center;"><span
+										style="font-size: 7pt;"><br></span></div>
+							</td>
+						</tr>
+
+						<tr>
+							<td colspan='2' style='padding:10px 0;'>
+								<table cellpadding='0' cellspacing='0' border='0' width='100%'>
+									<tr>
+										<td width='49.5%' style='text-align:center;'>
+											<a href='http://xn----v85e33bb9ic34ao1a46sxorqmat0dmry3f.com/?DirectPath=%2Fskins%2Fiweb-JYb065'
+												target="_blank" class="footer_01 pcLink03"
+												style='font-size:10px;'>PC버전보기</a>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+						<!--
+				<tr>
+					<td height='50'></td>
+				</tr>
+				-->
+					</table>
+				</td>
+			</tr>
+		</table>
+		<br>
+
+		<style type='text/css'>
+			.pcLink01 {
+				padding: 10px 0;
+				background: #f0f0f0;
+				width: 100%;
+				box-sizing: border-box;
+				height: 50px;
+			}
+
+			.pcLink02 {
+				float: right;
+				display: block;
+				width: 100px;
+				height: 30px;
+				border-radius: 3px;
+				text-align: center;
+				line-height: 30px;
+				font-size: 14px;
+				background: #fafafa;
+				box-sizing: border-box;
+				border: 1px solid #d1d1d1;
+				margin-right: 10px;
+				color: #6b6b6b;
+			}
+
+			.pcLink03,
+			.pcLink04 {
+				font-size: 12px;
+			}
+
+			/*
+.pcLink03{float:left;display:block;width:100px;height:30px;border-radius:3px;text-align:center;line-height:30px;font-size:14px;background:#fafafa;box-sizing:border-box;border:1px solid #d1d1d1;margin-left:10px;color:#6b6b6b;}
+.pcLink04{float:right;display:block;width:140px;height:30px;border-radius:3px;text-align:center;line-height:30px;font-size:14px;background:#fafafa;box-sizing:border-box;border:1px solid #d1d1d1;margin-right:10px;color:#6b6b6b;}
+*/
+		</style>
+		<!--
+<div class="pcLink01 clearfix" style='border-radius:0 0 30px 30px;'>
+	<a class="pcLink02" href='http://xn----v85e33bb9ic34ao1a46sxorqmat0dmry3f.com/?DirectPath=%2Fskins%2Fiweb-JYb065' target='_blank'>PC버전보기</a>
+</div>
+-->
+		<a href='javascript:callNumber("1555-5949")' style="display:block;
+		          width:100%;
+		          height:50px;
+		          background:rgba(0,0,0,0.8);
+		          position:fixed;
+		          left:0;
+		          bottom:0;
+		          z-index:10;
+		          text-align:center;
+		          line-height:50px;
+		          color:#ffffff;
+		          font-size:16px;
+		          text-decoration:none;">
+			<img src="../007/img/call2.png" style="width:30px;vertical-align:middle;">
+			&nbsp;&nbsp;전화연결
+		</a>
+
+
+
+		<div style='width:100%;height:50px;'></div>
+	</div>
+
+
+	<script type="text/javascript" src="../../module/popupoverlay/jquery.popupoverlay.js"></script>
+
+	<!-- 알림 메세지 -->
+	<a id="GblNotice_open" class="GblNotice_open"></a>
+
+	<div id="GblNotice" class="popup_background" style="min-width:250px;display:none;">
+		<div class="cls_buttonali" id="alertCloseBtn"><button class="GblNotice_close close_button_pop"></button></div>
+		<div class="popup_notice">
+			<div class="clearfix">
+				<div class="img_clear"><img src="../../module/popupoverlay/ico_notice.gif"></div>
+				<div class="pop_ttl0">알림</div>
+			</div>
+			<div class="pop_div_dotted"></div>
+			<div class="write_it"><span id="alertTxt" class="txt_bold"></span></div>
+			<div class="btn_ali_pop2" id="alertBtn"><input type="button" class="btn_notice_reg GblNotice_close"
+					value="확인" /></div>
+		</div>
+	</div>
+
+	<!-- confirm창 -->
+	<a id="conFirm_open" class="conFirm_open"></a>
+	<div id="conFirm" class="popup_background" style="min-width:250px;display:none;">
+		<div class="cls_buttonali"><button class="conFirm_close close_button_pop"></button></div>
+		<div class="popup_notice">
+			<div class="clearfix">
+				<div class="img_clear"><img src="../../module/popupoverlay/ico_notice.gif"></div>
+				<div class="pop_ttl0">확인</div>
+			</div>
+			<div class="pop_div_dotted"></div>
+			<div class="write_it"><span id="confirmTxt" class="txt_bold"></span></div>
+			<a class="conFirm_close" href="main.php@SITE_ID=kimhae.html#">
+				<div class="btn2_wrap">
+					<div class="btn_ali_pop3"><input type="button" class="btn_notice_reg_cancel" value="취소" /></div>
+					<div class="btn_ali_pop3" id="confirmBtn"><input type="button" class="btn_notice_reg_add"
+							value="확인"></div>
+				</div>
+			</a>
+		</div>
+	</div>
+
+	<!-- 멀티팝업 -->
+	<a id="multiBox_open" class="multiBox_open"></a>
+	<div id="multiBox" class="popup_background" style="min-width:250px;display:none">
+		<div class="popup_notice">
+			<div class="clearfix">
+				<div class="img_clear"><img src="../../module/popupoverlay/ico_notice.gif"></div>
+				<div class="pop_ttl0" id='multi_ttl'>팝업제목</div>
+				<div class="cls_buttonali2"><button class="multiBox_close close_button_pop"></button></div>
+			</div>
+			<div class="pop_div_dotted"></div>
+			<div class="write_it">
+				<div id='multiFrame' style="background:#fff;overflow:hidden;position:relative;"></div>
+			</div>
+		</div>
+	</div>
+
+	<!-- pg팝업 -->
+	<a id="pgBox_open" class="pgBox_open"></a>
+	<a id="pgBox_close" class="pgBox_close"></a>
+	<div id="pgBox" class="popup_background" style="min-width:250px;display:none;">
+		<div class="popup_notice">
+			<div class="write_it">
+				<div id='pgFrame' style="background:#fff;overflow:hidden;position:relative;"></div>
+			</div>
+		</div>
+	</div>
+
+
+	<!-- only팝업 -->
+	<a id="onlyBox_open" class="onlyBox_open"></a>
+	<a id="onlyBox_close" class="onlyBox_close"></a>
+	<div id="onlyBox" class="popup_background" style="min-width:250px;display:none;">
+		<div class="cls_buttonali" style='z-index:999;'><button class="onlyBox_close close_button_pop"></button></div>
+		<div class="popup_notice">
+			<div class="write_it">
+				<div id='onlyFrame' style="background:#fff;overflow:hidden;position:relative;"></div>
+			</div>
+		</div>
+	</div>
+
+	<!-- iframe팝업 -->
+	<a id="iframeOverlay_open" class="iframeOverlay_open"></a>
+	<div id="iframeOverlay" class="popup_background" style="min-width:250px;display:none;">
+		<div class="cls_buttonali"><button class="iframeOverlay_close close_button_pop3"></button></div>
+		<div id='iframeOverlayFrame' style="overflow:hidden;position:relative;"></div>
+	</div>
+
+
+
+	<!-- 배너설정팝업 -->
+	<a id="bannerBox_open" class="bannerBox_open"></a>
+	<div id="bannerBox" class="popup_background" style="min-width:250px;display:none;">
+		<div class="popup_notice">
+			<div class="clearfix">
+				<div class="img_clear"><img src="../../module/popupoverlay/ico_notice.gif"></div>
+				<div class="pop_ttl0" id='banner_ttl'>팝업제목</div>
+				<div class="cls_buttonali2"><button class="bannerBox_close close_button_pop"
+						onclick="SetBannerReload();"></button></div>
+			</div>
+			<div class="pop_div_dotted"></div>
+			<div class="write_it">
+				<div id='bannerFrame' style="background:#fff;overflow:hidden;position:relative;"></div>
+			</div>
+		</div>
+	</div>
+
+	<!-- aeulb팝업 -->
+	<a id="aeulbBox_open" class="aeulbBox_open"></a>
+	<div id="aeulbBox" class="popup_background" style="min-width:250px;display:none;">
+		<div class="popup_notice">
+			<div class="clearfix">
+				<div class="img_clear"><!--<img src="/skins/program_gbl/sms/img/ico_notice.gif">--></div>
+				<div class="pop_ttl0" id='aeulb_ttl'>팝업제목</div>
+				<div class="cls_buttonali2"><button class="aeulbBox_close close_button_pop"></button></div>
+			</div>
+			<!--<div class="pop_div_dotted"></div>-->
+			<div class="write_it">
+				<div id='aeulbFrame' style="background:#fff;overflow:hidden;position:relative;"></div>
+			</div>
+		</div>
+	</div>
+
+	<script>
+		$(document).ready(function () {
+
+			//팝업 스크립트
+			$('#GblNotice,#conFirm,#multiBox,#iframeOverlay,#aeulbBox').popup({
+				transition: 'all 0.3s',
+				blur: false,
+				escape: false,
+				scrolllock: true
+			});
+
+			$(".close_button_pop3").click(function () {
+				document.getElementById("iframeOverlayFrame").innerHTML = "";
+			})
+
+			//팝업 스크립트
+			$('#onlyBox').popup({
+				transition: 'all 0.3s',
+				blur: true,
+				escape: true,
+				scrolllock: false
+			});
+
+		});
+
+	</script>
+
+
+
+	<iframe name='ifra_gbl' src='about:blank' width='0' height='0' frameborder='0' scrolling='no'
+		style='display:none;'></iframe>
+	<script language='javascript'>
+		function iframeOverlayOn(url) {
+			chkParam = url.substr(1).split('?');
+			chkLen = chkParam.length;
+
+			if (chkLen > 1) {
+				param = '&autoplay=1';
+			} else {
+				param = '?autoplay=1';
+			}
+			document.getElementById("iframeOverlayFrame").innerHTML = "<iframe style='width:320px;height:300px;' src='http://m.xn----v85e33bb9ic34ao1a46sxorqmat0dmry3f.com/skins/blockContent/&quot;+url+param+&quot;' frameborder='0' allowfullscreen=''></iframe>";
+			$(".iframeOverlay_open").click();
+		}
+
+		function getParameter(name) {
+			name = name.replace(/[\[]/, "\\[").replace(/[\]]/, "\\]");
+			var regex = new RegExp("[\\?&]" + name + "=([^&#]*)"),
+				results = regex.exec(location.search);
+			return results === null ? "" : decodeURIComponent(results[1].replace(/\+/g, " "));
+		}
+	</script>
+	<script language="javascript">
+		function yolsaPop(n) {
+			//document.getElementById("multi_ttl").innerHTML = '자세히보기';
+			document.getElementById("iframeOverlayFrame").innerHTML = "<img style='width: 100%; height: auto;' src='http://i-web.kr/yolsa/upfile/" + n + "'>";
+			$(".iframeOverlay_open").click();
+		}
+		function yolsaMapPop(n) {
+			document.getElementById("multi_ttl").innerHTML = '자세히보기';
+			document.getElementById("multiFrame").innerHTML = "<iframe src='http://yolsachumo.org/skins/program/yolsa/up_index01.php?SITE_ID=kimhae&GBL_USERID=&UserOS=mobile&type=view&uid=" + n + "' width='360' height='500' frameborder='0' scrolling='auto'></iframe>";
+			$(".multiBox_open").click();
+		}
+
+		function iframeOverlayOn_yolsa(url) {
+			urlTxt = url.replace("youtu.be/", "www.youtube.com/embed/");
+			document.getElementById("iframeOverlayFrame").innerHTML = "<iframe width='360' height='180' src='http://m.xn----v85e33bb9ic34ao1a46sxorqmat0dmry3f.com/skins/blockContent/&quot;+urlTxt+&quot;' frameborder='0' allowfullscreen=''></iframe>";
+			$(".iframeOverlay_open").click();
+		}
+
+
+	</script>
+
+
+
+
+
+
+
+
+
+
+	<script>
+		//https://i-web.kr 로 접속한 경우 사용자 도메인(http)로 업로드한 이미지가 나오도록 경로를 강제로 변경한다
+		$(document).ready(function () {
+			$('img').each(function () {
+				var src = $(this).attr('src');
+				if (src && src.includes('/uploaded/smart/') && !src.startsWith('https://')) {
+					if (src.startsWith('http://') || src.startsWith('//')) {
+						// If the src starts with 'http://' or '//', change the base URL to 'https://i-web.kr'
+						var newSrc = 'https://i-web.kr' + src.replace(/^(http:\/\/|\/\/)?[^/]+/, '');
+						$(this).attr('src', newSrc);
+					} else {
+						// If the src is a relative URL, make it absolute with 'https://i-web.kr'
+						var newSrc = 'https://i-web.kr' + (src.startsWith('/') ? '' : '/') + src;
+						$(this).attr('src', newSrc);
+					}
+				}
+			});
+		});
+	</script>
+
+
+	<script type="text/javascript">
+
+		/*사이드 메뉴*/
+		var sideW = $('.menu_content').width();/*사이드 메뉴 width*/
+		var winH = $('body').height();
+		/*사이드 메뉴 가로만큼 뒤로빼기*/
+		$('.sideW').css({ 'left': -(sideW) + 'px' })
+		/*햄버거 버튼을 클릭했을때*/
+		$('.hamburger').click(function () {
+			/*메인컨텐츠 스크롤 막음(android)*/
+			var winH = $('body').height();
+			$('body').css({ 'overflow': 'hidden', 'height': 'winH' });
+			/*메인컨텐츠 스크롤 막음*/
+
+			/*사이드메뉴 이동이벤트*/
+			$(".menu_content").animate({
+				left: ['0', 'easeOutExpo']
+			}, 900);
+			$('.menu_content').addClass('navtop');
+			/*뒤쪽 반투명 레이어 나타남*/
+			$('.dimmed').css({ 'display': 'block' });
+			$('.wwrap').addClass('openw');
+
+			//스크롤 방지 메뉴 슬라이딩 후 삽입
+			var navH = $('.navtop').height();
+			var scrollPre = $('.scroll_pv').height();
+			/*메뉴 높이<기기높이 일때 사이드메뉴 스크롤 방지*/
+			if (scrollPre < navH) {
+				$('.dimmed,.hp_content,.menu_content').on('scroll touchmove mousewheel', function (e) {
+					e.preventDefault();
+					e.stopPropagation();
+					return false;
+				});
+
+			} else {/*기기높이<메뉴높이 일때 사이드메뉴 스크롤 가능*/
+				$('.dimmed,.hp_content').on('scroll touchmove mousewheel', function (e) {
+					e.preventDefault();
+					e.stopPropagation();
+					return false;
+				});
+			}
+		})/*열었을때 이벤트 끝*/
+
+		$('.close_ham,.dimmed').click(function () {
+			/*닫기버튼 고정해제*/
+			$(this).removeClass('close_fixed')
+			$('body').css({ 'overflow': 'auto', 'height': 'auto' });
+			$('.menu_content').removeClass('navtop');
+			/*메뉴 들어가기*/
+			$(".menu_content").animate({
+				left: ['-100%', 'easeOutExpo']
+			}, 900);
+			/*메인컨텐츠 스크롤 막음 해제*/
+			$('.dimmed,.hp_content').off('scroll touchmove mousewheel');
+			/*메뉴가 닫히면 메뉴스크롤 최상단으로*/
+			$('.menu_content').scrollTop(0);
+			/*메뉴가 닫히면 아코디언도 전부 닫힘*/
+			$("#accordion").accordion({
+				active: false,
+				collapsible: true
+			});
+			$('.dimmed').css({ 'display': 'none' });
+			$('.wwrap').removeClass('openw')
+			/*쇼핑몰 검색창 값 초기화*/
+			$('.m_shop_search').val('');
+		})/*닫혔때 이벤트 끝*/
+
+		/*최상단 버튼 메뉴열렸을때는 메뉴 top/ 컨텐츠일때는 컨텐츠  top*/
+		$('#MOVE_TOP_BTN').click(function () {
+			if ($('.menu_content').hasClass('navtop')) {
+				$('.menu_content').scrollTop(0);
+			} else {
+				$(document).scrollTop(0);
+			}
+		})
+
+		// 스크롤 했을때 상단 헤더 고정시 효과
+		var topBar = $(".ham_wrap").offset();
+		$(window).scroll(function () {
+			var docScrollY = $(document).scrollTop()
+
+			if (docScrollY > 0) {//헤더높이많큼 값을 넣어야함
+				$('.m_menu').addClass('shadow_m')
+			} else {
+				$('.m_menu').removeClass('shadow_m')
+			}
+
+		});
+
+
+		$(document).ready(function () {
+
+
+
+			//추가계좌정보 관련 스크립트
+			$('.bank_btn').click(function () {
+				var bankH = $('.mo_bank').height() - $('.acc_btn').height();
+				$('.bank_more').css({ 'max-height': bankH + 'px' });
+				var acc_text = $('.bank_btn').text();
+
+				$('.bank_more').toggle();
+				$('.mo_account,.bank_n,.acc_m').toggle();
+
+				if (acc_text == '+ 대표계좌정보') { // 타행
+					$('.bank_btn').text('+ 더보기');
+				} else { // 그 외에는
+					$('.bank_btn').text('+ 대표계좌정보');
+				}
+			});
+
+
+
+		});
+
+		heightH = 1;
+
+		var winW = $(window).width();
+		var thumW = $('.pd_thum').width();
+		var bank = $('.bank_more').height();
+
+
+		$('.shop_search').css({ 'width': (winW - 72) + 'px' });
+		$('.pd_thum').css({ 'height': thumW * heightH + 'px' });
+
+
+		//리사이즈시 레이아웃 조정
+
+
+
+		$(window).resize(function () {
+
+			var winW = $(window).width();
+			var thumW = $('.pd_thum').width();
+			var bank = $('.bank_more').height();
+
+
+			$('.shop_search').css({ 'width': (winW - 72) + 'px' });
+			$('.pd_thum').css({ 'height': thumW * heightH + 'px' });
+
+		})
+
+
+		//배송,환불정보, 리뷰 내용 아코디언
+		$(function () {
+			$(".pro_sp_info,.review_acco").accordion({
+				heightStyle: "content",
+				collapsible: true,
+				active: false,
+			});
+		});
+
+
+		//하단 옵션선택 고정 높이에 따른 padding-bottom 조정
+
+		$(function () {
+			var fixed_opth = $('.fixed_opt').height();
+
+			$('body').css({ 'padding-bottom': fixed_opth + 'px' })
+
+			$(window).resize(function () {
+
+				var fixed_opth = $('.fixed_opt').height();
+				$('body').css({ 'padding-bottom': fixed_opth + 'px' })
+			});
+
+		})
+
+		//주문내역 기간검색 버튼 색상
+		$(function () {
+			$('.os_sc_btn li a').click(function () {
+				$('.os_sc_btn li a').removeClass('us_click')
+				$(this).addClass('us_click');
+
+			})
+		});
+
+		$('.kb_show p').click(function () {
+			$(".kb_img").stop().slideToggle(300, function () {
+				$(this).click(function () {
+					$(this).slideUp();
+				})
+			});
+		});
+
+
+	</script>
+</div>

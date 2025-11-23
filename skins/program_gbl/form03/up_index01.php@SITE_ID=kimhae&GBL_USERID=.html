@@ -1,0 +1,147 @@
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link type='text/css' rel='stylesheet' href='../../../css/style.css'>
+<script language='javascript' src='../../module/js/common.js'></script>
+<script src="../../js/jquery-1.11.2.min.js"></script>
+<script language='javascript'>
+function filedownload(r,s){
+	form = document.frm_filedown;
+	form.rfile.value = r;
+	form.sname.value = s;
+	form.submit();
+}
+</script>
+
+<form name='frm_filedown' method='post' action='http://m.xn----v85e33bb9ic34ao1a46sxorqmat0dmry3f.com/skins/board/file_down.php'>
+<input type='hidden' name='rfile' value=''>
+<input type='hidden' name='sname' value=''>
+<input type='hidden' name='userid' value='kimhae'>
+</form>
+<table cellpadding='0' cellspacing='0' border='0' width='100%'>
+	<tr>
+		<td>
+
+		
+<script language="javascript">
+function check_form(){
+	form = document.frm01;
+
+	if(isFrmEmpty(form.name,"성명을 입력해 주십시오"))	return;
+	if(isFrmEmpty(form.mobile,"연락처를 입력해 주십시오"))	return;
+
+	if(form.type.value == 'write'){
+		if(form.chk.checked == false){
+			alert('개인정보처리방침에 동의해 주시기 바랍니다');
+			return;
+		}
+	}
+
+	form.action = 'proc01.php';
+	form.submit();
+}
+
+function check_del(){
+	if(confirm('삭제하시겠습니까?')){
+		form = document.frm01;
+		form.type.value = 'del';
+		form.action = 'proc01.php';
+		form.submit();
+	}else{
+		return;
+	}
+}
+
+function reg_list(){
+	form = document.frm01;
+	form.type.value = 'list';
+	form.action = "/skins/program_gbl/form03/up_index01.php";
+	form.submit();
+
+}
+
+</script>
+
+
+
+<form name='frm01' action="http://m.xn----v85e33bb9ic34ao1a46sxorqmat0dmry3f.com/skins/program_gbl/form03/proc01.php" method='post' ENCTYPE="multipart/form-data">
+<input type='hidden' name='type' value='write'>
+<input type='hidden' name='uid' value=''>
+<input type='hidden' name='skin_num' value=''>
+<input type='hidden' name='SITE_ID' value='kimhae'>
+<input type='hidden' name='GBL_USERID' value=''>
+<input type='hidden' name='next_url' value="/skins/program_gbl/form03/up_index01.php">
+<input type='hidden' name='record_start' value=''>
+<input type='hidden' name='field' value=''>
+<input type='hidden' name='word' value=''>
+<input type='hidden' name='iw_name' value='김해제일풍경채'>
+<input type='hidden' name='iw_email' value='jslimmmm@naver.com'>
+
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td align='right'><img src='../../common_img/join_tt_icon01.gif' style='margin:0 5 0 0'>는 필수 입력사항입니다</td>
+	</tr>
+	<tr>
+		<td>
+
+			<table cellpadding='0' cellspacing='0' border='0' width='100%' class='zTable'>
+                				<tr>
+					<th width="20%" ><img src='../../common_img/join_tt_icon01.gif' style='margin:0 5 0 0'>성명</th>
+					<td width="80%"><input type='text' name='name' value='' style='width:200px;' autocomplete="off"></td>
+				</tr>
+
+				<tr>
+					<th><img src='../../common_img/join_tt_icon01.gif' style='margin:0 5 0 0'>연락처</th>
+					<td><input type='text' name='mobile' value='' style='width:200px;ime-mode:disabled;' autocomplete="off"></td>
+				</tr>
+							
+			
+			
+			
+							<tr>
+					<th><img src='../../common_img/join_tt_icon02.gif' style='margin:0 5 0 0'>문의내용</th>
+					<td><textarea name='ment' style='width:100%;height:120px;resize:none;' placeholder=''></textarea></td>
+				</tr>
+					
+	<tr>
+		<td style='padding:30px 0px 0px 0px;' colspan='2'>
+			<table cellpadding='0' cellspacing='0' border='0' width='100%'>
+				<tr>
+					<td style='border:1px solid #ccc;background:#f9f9f9;padding:5px;'><iframe name='ifra_policy' src='../policyMent.php@SITE_ID=kimhae&amp;pType=2.html' width='100%' height='200' frameborder='0' scrolling='auto'></iframe></td>
+				</tr>
+				<tr>
+					<td align='right'><input type='checkbox' name='chk' value='1' checked>동의합니다.</td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+
+
+
+
+
+
+
+
+
+		<tr>
+		<td align='center' style='padding:50px 0px 0px 0px;' colspan='2'><a href="javascript:check_form();" class='big cbtn blue'>상담신청</a></td>
+	</tr>
+	
+
+</table>
+
+
+</form>
+	</tr>
+</table>
+
+
+
+
+<script>
+$(document).ready(function () {
+	parent.postMessage(document.body.scrollHeight,"*");
+});
+</script>

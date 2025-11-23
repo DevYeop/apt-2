@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/sheet",
+      "destination": "https://script.google.com/macros/s/AKfycby9dOE8z3LDdz-zZlXWeZG8Giql0lY9MKL0oLGrlx9HkWNnO7YAq-RgvvJ-aodfCRY/exec"
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=0" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet">
+<script src="../../js/jquery-1.11.2.min.js"></script>
+
+<style>
+    .newly-list * {
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+        text-decoration: none;
+        box-sizing: border-box;
+        font-family: "Pretendard", sans-serif;
+        line-height: 1.5em;
+    }
+
+    .newly-list {
+        width: 1200px;
+        margin: 0 auto;
+    }
+
+    .newly-list h1 {
+        margin: 0 auto 30px;
+        font-size: 32px;
+        font-weight: 600;
+        color: #947d6d;
+        text-align: center;
+    }
+
+    .newly-list .table-wrap {
+        display: flex;
+        gap: 16px;
+    }
+
+    .newly-list .table-wrap table {
+        width: calc(100% / 3);
+        border-collapse: collapse;
+        border-top: 3px solid #01123f;
+        border-bottom: 2px solid #bca476;
+    }
+
+    .newly-list .table-wrap table tr th {
+        padding: 7px 5px;
+        background: #f1f1f1;
+        border: 1px solid #f1f1f1;
+        font-size: 20px;
+        color: #212121;
+    }
+
+    .newly-list .table-wrap table tr th.num {
+        width: 80px;
+    }
+
+    .newly-list .table-wrap table tr th.date {
+        width: 120px;
+    }
+
+    .newly-list .table-wrap table tr td {
+        padding: 7px 5px;
+        border: 1px solid #f1f1f1;
+        font-size: 18px;
+        color: #333;
+        text-align: center;
+    }
+
+    .newly-list .table-wrap table tr td:nth-child(1) {
+        font-size: 16px;
+        font-weight: 300;
+        color: #666;
+    }
+
+    .newly-list .table-wrap table tr td:nth-child(3) {
+        font-size: 16px;
+        font-weight: 300;
+        color: #666;
+    }
+
+    .mobile {
+        display: none;
+    }
+
+    @media screen and (max-width: 768px) {
+        .pc {
+            display: none;
+        }
+
+        .mobile {
+            display: block;
+        }
+
+        .newly-list {
+            width: 100%;
+        }
+
+        .newly-list h1 {
+            margin: 0 auto 20px;
+            font-size: 24px;
+        }
+
+        .newly-list .table-wrap {
+            gap: 10px;
+        }
+
+        .newly-list .table-wrap table {
+            width: 50%;
+        }
+
+        .newly-list .table-wrap table tr th {
+            padding: 5px 3px;
+            font-size: 16px;
+        }
+
+        .newly-list .table-wrap table tr th.num {
+            width: 40px;
+        }
+
+        .newly-list .table-wrap table tr th.date {
+            width: 52px;
+        }
+
+        .newly-list .table-wrap table tr td {
+            padding: 5px 3px;
+            font-size: 16px;
+        }
+
+        .newly-list .table-wrap table tr td:nth-child(1) {
+            font-weight: 300;
+        }
+
+        .newly-list .table-wrap table tr td:nth-child(3) {
+            font-weight: 300;
+        }
+    }
+</style>
+
+
+
+<div class="newly-list" id='bodyTable'>
+    <h1>최근 방문예약 등록 리스트</h1>
+
+    <div class="table-wrap">
+        <table>
+            <tr>
+                <th class="num">번호</th>
+                <th class="name">성함</th>
+                <th class="date">날짜</th>
+            </tr>
+            <tr>
+                <td>394</td>
+                <td>추** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+            <tr>
+                <td>393</td>
+                <td>이** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+            <tr>
+                <td>392</td>
+                <td>서** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+            <tr>
+                <td>391</td>
+                <td>장** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+            <tr>
+                <td>390</td>
+                <td>차** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+        </table>
+
+        <table>
+            <tr>
+                <th class="num">번호</th>
+                <th class="name">성함</th>
+                <th class="date">날짜</th>
+            </tr>
+            <tr>
+                <td>389</td>
+                <td>옥** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+            <tr>
+                <td>388</td>
+                <td>옥** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+            <tr>
+                <td>387</td>
+                <td>양** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+            <tr>
+                <td>386</td>
+                <td>노** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+            <tr>
+                <td>385</td>
+                <td>전** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+        </table>
+
+        <table class="pc">
+            <tr>
+                <th class="num">번호</th>
+                <th class="name">성함</th>
+                <th class="date">날짜</th>
+            </tr>
+            <tr>
+                <td>384</td>
+                <td>박** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+            <tr>
+                <td>383</td>
+                <td>이** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+            <tr>
+                <td>382</td>
+                <td>김** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+            <tr>
+                <td>381</td>
+                <td>왕** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+            <tr>
+                <td>380</td>
+                <td>이** </td>
+                <td>
+                    <span class='pc'>2025-08-28</span>
+                    <span class='mobile'>08-28</span>
+                </td>
+            </tr>
+        </table>
+    </div>
+</div>
+<!-- 예약자명단 데이터 불러오기 및 DOM 조작 -->
+<script>
+
+    const scriptURL = "/api/sheet";
+
+    function formatDate(isoString) {
+        if (!isoString) return "";
+
+        // JS Date 객체로 변환
+        const date = new Date(isoString);
+
+        // 한국 시간대(KST)로 변환
+        const year = date.getFullYear();
+        const month = String(date.getMonth() + 1).padStart(2, "0");
+        const day = String(date.getDate()).padStart(2, "0");
+
+        return `${year}-${month}-${day}`; // "2025-08-29"
+    }
+
+    function formatDateMobile(isoString) {
+        if (!isoString) return "";
+        const date = new Date(isoString);
+        const month = String(date.getMonth() + 1).padStart(2, "0");
+        const day = String(date.getDate()).padStart(2, "0");
+        return `${month}-${day}`; // "08-29"
+    }
+
+
+    fetch(scriptURL)
+        .then(res => res.json())
+        .then(data => {
+            console.log("스프레드시트 데이터:", data);
+
+            // 최신 데이터부터 15개만 잘라서 3등분
+            const latest = data.reverse().slice(0, 15); // 최신 15개
+            const chunkSize = 5;
+
+            // 테이블 DOM 참조 (3개 테이블)
+            const tables = document.querySelectorAll(".newly-list .table-wrap table");
+
+            for (let t = 0; t < tables.length; t++) {
+                const tbody = tables[t];
+                // 헤더행 빼고 기존 tr 초기화
+                tbody.querySelectorAll("tr:not(:first-child)").forEach(tr => tr.remove());
+
+                // 데이터 넣기
+                const chunk = latest.slice(t * chunkSize, (t + 1) * chunkSize);
+                chunk.forEach(row => {
+                    const tr = document.createElement("tr");
+
+                    // 번호
+                    const tdNum = document.createElement("td");
+                    tdNum.textContent = row.r_num;
+
+                    // 이름 (가려서 표시: 첫 글자 + **)
+                    const tdName = document.createElement("td");
+                    let maskedName = row.name ? row.name[0] + "**" : "";
+
+                    // ✅ 오늘 날짜와 신청일(timestamp) 비교
+                    const today = new Date();
+                    const todayStr = today.getFullYear() + "-" +
+                        String(today.getMonth() + 1).padStart(2, "0") + "-" +
+                        String(today.getDate()).padStart(2, "0");
+
+                    const tsDate = formatDate(row.timestamp); // "YYYY-MM-DD" 로 변환된 신청일
+
+                    if (tsDate === todayStr) {
+                        maskedName += ' <img src="https://leolee-s3-bucket.s3.ap-northeast-2.amazonaws.com/apt-imgs/mBoardNew.gif" alt="new">';
+                    }
+
+                    tdName.innerHTML = maskedName;
+
+                    // 날짜 (PC/모바일 두 가지 포맷)
+                    const tdDate = document.createElement("td");
+                    const spanPc = document.createElement("span");
+                    spanPc.className = "pc";
+                    spanPc.textContent = tsDate;
+
+                    const spanMobile = document.createElement("span");
+                    spanMobile.className = "mobile";
+                    spanMobile.textContent = formatDateMobile(row.timestamp);
+
+                    tdDate.appendChild(spanPc);
+                    tdDate.appendChild(spanMobile);
+
+                    tr.appendChild(tdNum);
+                    tr.appendChild(tdName);
+                    tr.appendChild(tdDate);
+
+                    tbody.appendChild(tr);
+                });
+
+            }
+        })
+        .catch(err => console.error(err));
+</script>
+
+
+<script>
+    $(document).ready(function () {
+        h = $('#bodyTable').height() + 100;
+        parent.postMessage(h, "*");
+    });
+</script>

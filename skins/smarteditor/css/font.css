@@ -1,0 +1,18 @@
+@font-face {
+  font-family: 'NEXON-Lv1-Gothic-Low-OTF';
+  src: url('../font/NEXON Lv1 Gothic Low OTF.eot');
+  src: url('../font/NEXON Lv1 Gothic Low OTF.eot@') format('embedded-opentype'), /* ie 6,7,8 적용 embedded-opentype ie 8,9 적용 */
+       url('../font/NEXON Lv1 Gothic Low OTF.woff') format('woff'); /* ie 제외한 나머지 */
+
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Spoqa-Han-Sans';
+  src: url('../font/SpoqaHanSansNeo-Regular.eot');
+  src: url('../font/SpoqaHanSansNeo-Regular.eot@') format('embedded-opentype'), /* ie 6,7,8 적용 embedded-opentype ie 8,9 적용 */
+       url('../font/SpoqaHanSansNeo-Regular.woff') format('woff'); /* ie 제외한 나머지 */
+
+  font-weight: normal;
+  font-style: normal;
+}

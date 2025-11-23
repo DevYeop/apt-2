@@ -1,0 +1,185 @@
+@import url('../skins/button.css');
+
+BODY{color:#000000; margin:0px;}
+p{margin-top:1px;margin-bottom:1px;}
+P,blockquote,br {font-size:12px; font-color:#000000;}
+form {margin:0px;}
+img{border:0}
+.input_0{border:0px}
+form {margin:0px;}
+
+a,TD,SELECT,input,DIV,form,TEXTAREA,center,option,pre {font-size:12px; color: #777777;}
+A:link { text-decoration:none; color:#000000;}
+A:visited { text-decoration:none; color:#000000;}
+A:text { text-decoration:none; color:#000000;}
+A:active { text-decoration:none; color: #000000;}
+A:hover {color:red; text-decoration:none;}
+
+/* ¸Þ´º */
+.top_m:link { color:afafaf; font-family : µ¸¿ò,±¼¸²; text-decoration: none; font-weight:bold;}
+.top_m:visited { color:afafaf; font-family : µ¸¿ò,±¼¸²; text-decoration: none; font-weight:bold;}
+.top_m:hover { color:ffffff; font-family : µ¸¿ò,±¼¸²; text-decoration: none; font-weight:bold;}
+.top_m:active { color:ffffff; font-family : µ¸¿ò,±¼¸²; text-decoration: none; font-weight:bold;}
+
+.top_out:link { color:f8970c; font-family : µ¸¿ò,±¼¸²; text-decoration: none; font-weight:bold;}
+.top_out:visited { color:f8970c; font-family : µ¸¿ò,±¼¸²; text-decoration: none; font-weight:bold;}
+.top_out:hover { color:d81a1a; font-family : µ¸¿ò,±¼¸²; text-decoration: none; font-weight:bold;}
+.top_out:active { color:d81a1a; font-family : µ¸¿ò,±¼¸²; text-decoration: none; font-weight:bold;}
+
+.lstyle01{color: #0099FF;	font-weight: bold;}
+
+.day_F {color:red; font-size:35px; font-weight:bold;}
+.stal {color:red; font-size:12px; font-weight:bold;}
+.style44 {color:#004084; font-size:10px; font-weight:bold;}
+.input-style {FONT-SIZE: 9pt; BACKGROUND-COLOR: #ffffff; color: #000000; border: 1 solid #a6a6a6;style="border:none"; width:90%;}
+
+.board1{font-size:12px;font-family:µ¸¿òÃ¼;color:#777777;}
+.board1:hover {color:#7CC1D0; text-decoration:none;cursor:hand;}
+.board2{font-size:12px;font-family:µ¸¿òÃ¼;color:#a2a2a2;}
+.board2:hover {color:#1CBBB4; text-decoration:none;cursor:hand;}
+.board3{font-size:12px;font-family:µ¸¿òÃ¼;color:#a2a2a2;}
+.board3:hover {color:#D87CB2; text-decoration:none;cursor:hand;}
+.board4{font-size:12px;font-family:µ¸¿òÃ¼;color:#a2a2a2;}
+.board4:hover {color:#37CE90; text-decoration:none;cursor:hand;}
+
+.board_style{font-size:12px;font-family:µ¸¿òÃ¼;color:#828282;}
+.board_style:hover {color:#F16D00; text-decoration:none;cursor:hand;}
+
+.blue_tb1{background:EEF9FF; text-align:center; font-family:'µ¸À½'; font-size:12px; color:407CA0;}
+.gray_tb1{background:F6F6F6; text-align:center; font-family:'µ¸À½'; font-size:12px; color:407CA0; font-weight:bold;}
+.green_tb1{background:EFFDDD;font-family:'µ¸À½'; font-size:12px; color:67784D; font-weight:bold;height:30px;width:100px;padding-left:10px;}
+.green_tb2{background:FFFFFF; font-family:'µ¸À½'; font-size:12px;padding-left:10px;}
+.green_tb3{background:EFFDDD;text-align:center;font-family:'µ¸À½'; font-size:12px; color:67784D; font-weight:bold;height:30px;}
+.green_tb4{background:FFFFFF; text-align:center;font-family:'µ¸À½'; font-size:12px;height:25px;}
+.yellow_tb1{background:F8FBF0; text-align:center; font-family:'µ¸À½'; font-size:12px; color:000000;}
+.sky_tb1{background:F4F8F8; text-align:center; font-family:'µ¸À½'; font-size:12px; color:649090;height:30px;font-weight:bold;}
+
+.note01{color:#555555;font-family:'µ¸À½';}
+.note02{color:#555555;font-family:'µ¸À½';padding-left:10px;}
+
+
+
+
+
+
+.order_1{color: #F7C62B;font-weight: bold;font-size:18px;}
+.order_2{color: #F7C62B;font-weight: bold;font-size:18px;}
+
+.total_style1{border:0px;width:100px;height:14px;text-align:right;font-size:12px;color:'#777777';font-weight:bold;background-color:#F8F8F8;}
+.total_style2{border:0px;width:100px;height:20px;text-align:right;font-size:15px;color:'#777777';font-weight:bold;background-color:#F8F8F8;}
+.total_style3{border:0px;width:30px;height:14px;text-align:center;font-size:12px;color:'#777777';background-color:#F8F8F8;}
+
+
+
+
+
+.txt01{font-size:12px;font-family:µ¸À½;color:666666;font-weight:bold;}
+
+
+
+
+
+/* ÅØ½ºÆ® */
+.s td	{font-size: 12px; color: 464646;}
+.s2 td	{font-size: 12px; line-height:16px;}
+.s2 	{font-size: 12px;}
+.red	{color: f40c0c;}
+.w2 td {font-size: 12px; color: #ffffff; letter-spacing:-1px;}
+.w td {font-size: 12px; color: #ffffff;}
+.w {font-size: 12px; color: #ffffff;}
+.l_tit  { color: 000000; font-weight:bold; padding-left:14px;}
+
+
+
+/* Å×ÀÌºí */
+.tab_tit   {font-size: 12px; background-color:f9f9f9;padding-left:15px;}
+.tab	   {font-size: 12px; padding-left:10px;}
+.tab_tit30   {font-size: 12px; background-color:f9f9f9;padding-left:15px;height:30px;}
+
+.black_tab_tit   {font-size: 12px; background-color:000000;padding-left:15px;color:B6B6B6;}
+.black_tab	   {font-size: 12px; padding-left:10px;color:B6B6B6;}
+.black_tab_tit30   {font-size: 12px; background-color:000000;padding-left:15px;height:30px;color:B6B6B6;}
+
+
+/* ÅØ½ºÆ® */
+.txt01{color:FF0000; font-weight:bold; font-size:12px;}
+.txt02{text-decoration:underline;font-weight:bold; font-size:12px;}
+
+
+/* ÆÄÀÏÃ·ºÎ */
+.file01 { border:1px solid A0A0A0;width:315px;height:20px;} 
+.file02 { border:1px solid A0A0A0;width:281px;height:20px;}
+
+
+
+.ks_red{color:'#de712e';font-size:12px;}
+.ks_blue{color:'#52809a';font-size:12px;}
+
+
+
+
+
+
+
+
+
+.inp01{border:1px solid #C7C7C7;height:17px;}
+.mtd01{width:100px;height:33px;background-color:'F8F8F8'; padding-left:9px;font-weight:bold;font-size:12px;}
+.mtd02{padding-left:9px;}
+
+
+
+
+
+
+.black_input01{background-color:#000000;color:B6B6B6;border: 1 solid B6B6B6;}
+.black_file01 {background-color:#000000; border:1px solid B6B6B6;width:315px;height:20px;} 
+
+
+/* ÀÏ¹Ý°Ô½ÃÆÇ */
+.bbs {
+		color:656565;
+		font-size:12px
+		font-family:µ¸¿ò;
+		font-weight:bold;
+		padding:5 0 5 0;
+}
+
+.bbs01 {
+		color:828282;
+		font-size:12px;
+		font-family:µ¸¿ò;
+		padding:5 0 5 0;
+}
+.bbs02 {
+		color:454545;
+		font-size:14px;
+		font-family:µ¸¿ò;
+		font-weight:bold;
+		padding:7 0 7 10;
+}
+.bbs03 {
+		color:656565;
+		font-size:12px;
+		font-family:µ¸¿ò;
+		font-weight:bold;
+		padding:5 0 5 0;
+}
+.bbs03 {
+		color:898989;
+		font-size:12px;
+		font-weight:bold;
+		font-family:µ¸¿ò;
+		padding:4 0 4 0;
+}
+.bbs04 {
+		color:79b003;
+		font-size:12px;
+		font-weight:bold;
+		font-family:µ¸¿ò;
+}
+.bbs05 {
+		color:898989;
+		font-size:12px
+		font-family:µ¸¿ò;
+}

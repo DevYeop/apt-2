@@ -1,0 +1,171 @@
+.bannerGuide{
+	width:100%;
+	/*height:100%;*/
+	border:1px solid #d1d1d1;
+	/*background:#f1f1f1;*/
+	box-sizing:border-box;
+	position: relative;
+	/*display: inline-block;*/
+	overflow: hidden; /* 불필요한 부분 가리기 */
+	padding: 1px;
+	background:url(../images/bannerGuide.jpg) center center;
+}
+
+.backgroundGuide{
+	width:100%;
+	/*height:100%;*/
+	border:1px solid #d1d1d1;
+	background:url(../images/backgroundGuide.jpg) center center;
+	box-sizing:border-box;
+	position: relative;
+	overflow: hidden; /* 불필요한 부분 가리기 */
+	padding: 1px;
+}
+
+
+.mapGuide{
+	width:100%;
+	/*height:100%;*/
+	border:1px solid #d1d1d1;
+	background:url(../images/mapGuide.jpg) center center;
+	box-sizing:border-box;
+	position: relative;
+	overflow: hidden; /* 불필요한 부분 가리기 */
+	padding: 1px;
+}
+
+
+.boardGalleryGuide{
+	width:100%;
+	/*height:100%;*/
+	border:1px solid #d1d1d1;
+	background:url(../images/boardGalleryGuide.jpg) center center;
+	box-sizing:border-box;
+	position: relative;
+	overflow: hidden; /* 불필요한 부분 가리기 */
+	padding: 1px;
+}
+.boardListGuide{
+	width:100%;
+	/*height:100%;*/
+	border:1px solid #d1d1d1;
+	background:url(../images/boardListGuide.jpg) center center;
+	box-sizing:border-box;
+	position: relative;
+	overflow: hidden; /* 불필요한 부분 가리기 */
+	padding: 1px;
+}
+
+
+.shopGuide{
+	width:100%;
+	/*height:100%;*/
+	border:1px solid #d1d1d1;
+	background:url(../images/shopGuide.jpg) center center;
+	box-sizing:border-box;
+	position: relative;
+	overflow: hidden; /* 불필요한 부분 가리기 */
+	padding: 1px;
+}
+
+
+.configBox{
+	position:relative;
+	display:block;
+	width:100%;
+	/*height:100%;*/
+}
+
+.configBtnTxt{
+	font-family:'NanumGothic';
+	position:absolute;
+	background-color:rgba(0,0,0,0.5);
+	z-index:50;
+	top:0;
+	left:0;
+	opacity:0;
+	text-align:center;
+	color:#fff;
+	font-weight:800;
+	font-size:16px;
+	transition:all 0.5s;
+}
+
+.configBtnTxt:hover {
+	transform:scale(1.3);
+}
+
+.configBtnTxt .reds{
+	text-shadow: -1.5px 0 #ff0000, 0 1.5px #ff0000, 1.5px 0 #ff0000, 0 -1.5px #ff0000;
+}
+
+.configBtnTxt .orange{
+	text-shadow: -1.5px 0 #de712e, 0 1.5px #de712e, 1.5px 0 #de712e, 0 -1.5px #de712e;
+}
+
+.configBtnTxt .blue{
+	text-shadow: -1.5px 0 #2196f3, 0 1.5px #2196f3, 1.5px 0 #2196f3, 0 -1.5px #2196f3;
+}
+
+.configBtnTxt .black{
+	text-shadow: -1.5px 0 #000, 0 1.5px #000, 1.5px 0 #000, 0 -1.5px #000;
+}
+
+.configBtnTxt .green{
+	text-shadow: -1.5px 0 #4caf50, 0 1.5px #4caf50, 1.5px 0 #4caf50, 0 -1.5px #4caf50;
+}
+
+.configBtnTxt .purple{
+	text-shadow: -1.5px 0 #CB46E8, 0 1.5px #CB46E8, 1.5px 0 #CB46E8, 0 -1.5px #CB46E8;
+}
+
+
+
+.blockSetArea{
+	font-family:'NanumGothic';
+	width:100%;
+	height:50px;
+	background:#0000ff;
+	line-height:50px;
+	text-align:center;
+	font-weight:800;
+	color:#fff;
+	font-size:18px;
+/*
+	margin:30px 0;
+*/
+}
+
+.blockSetArea:hover{	color:#ff0000;}
+/*
+#blockWrap{
+	padding:0 5px;
+}
+*/
+/* 블럭 순서변경용 */
+#blockWrap .blockListDiv{
+	position: relative;
+	border-bottom: 2px dashed #ff0000;
+}
+
+/* 블럭 순서변경용 */
+#blockWrap .UDbtn{
+	position: absolute;
+	left: 10px;
+	top: 50%;
+	margin-top:-60px;
+	font-size: 20px;
+	text-align: center;
+	cursor: pointer;
+	z-index:99;
+	color:#ff0000;
+	text-shadow: -1.3px 0 #fff, 0 1.3px #fff, 1.3px 0 #fff, 0 -1.3px #fff;
+}
+/* 블럭 순서변경용 */
+#blockWrap li{list-style:none;margin:3px 0;}
+
+/* 블럭 순서변경용 */
+#blockWrap .Ubtn:hover, #blockWrap .Dbtn:hover{
+	-webkit-transform: scale(1.4);
+	transform: scale(1.4);
+}
